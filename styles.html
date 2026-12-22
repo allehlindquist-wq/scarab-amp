@@ -3,67 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scarab Amp — Choose a style</title>
+<meta name="robots" content="noindex">
+<title>Scarab Amp — Three design directions</title>
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root{--char:#171D23;--slate:#222B33;--teal:#1A9E9A;--gold:#C9A55A;--muted:#aab3bb}
+  :root{--bg:#0B0C0E;--panel:#121417;--bone:#F0ECE4;--copper:#C87D4B;--muted:#9b968d;--line:rgba(240,236,228,.12);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Space Grotesk',Inter,system-ui,sans-serif}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--char);color:#fff;font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--bone);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   img{display:block;max-width:100%}
-  .wrap{max-width:640px;margin:0 auto;padding:40px 22px 56px}
-  header{text-align:center;margin-bottom:36px}
-  header img{width:104px;height:104px;margin:0 auto 18px;border-radius:16px}
-  h1{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(26px,7vw,34px);line-height:1.2}
-  header p{margin-top:10px;color:var(--muted)}
-  .card{display:block;background:var(--slate);border:1px solid rgba(255,255,255,.08);border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;margin-bottom:22px}
-  .card .thumb{aspect-ratio:16/9;overflow:hidden;position:relative}
-  .card .thumb img{width:100%;height:100%;object-fit:cover}
-  .card .thumb.light{background:#F5F2EB;padding:18px}
-  .card .thumb.light img{border:6px solid #fff}
-  .card .body{padding:18px 20px 20px}
-  .card h2{font-family:Montserrat,sans-serif;font-weight:700;font-size:19px}
-  .card h2 span{color:var(--gold)}
-  .card p{color:#cfd5da;font-size:15px;margin-top:6px}
-  .btn{display:block;margin-top:16px;text-align:center;background:var(--teal);color:#fff;font-family:Montserrat,sans-serif;font-weight:700;font-size:15px;padding:14px 18px;border-radius:4px}
+  a{color:inherit}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+  .top{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+  .top .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .top .brand img{width:34px;height:34px;border-radius:8px}
+  .top .brand span{font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+  .top .idx{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .hero{padding:64px 0 44px;max-width:780px}
+  .eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--copper);margin-bottom:18px}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(42px,8vw,84px);line-height:.98;letter-spacing:-.01em}
+  h1 em{font-style:italic;color:#d9cfc1}
+  .hero p{margin-top:22px;color:var(--muted);font-size:16px;max-width:540px}
+  .grid{display:grid;grid-template-columns:1fr;gap:26px;padding-bottom:64px}
+  .plate{display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);background:var(--panel);transition:border-color .25s,transform .25s}
+  .plate:hover{border-color:rgba(200,125,75,.55);transform:translateY(-3px)}
+  .frame{position:relative;aspect-ratio:4/5;overflow:hidden;background:#000}
+  .frame img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .plate:hover .frame img{transform:scale(1.03)}
+  .frame .num{position:absolute;top:16px;left:16px;font-family:var(--serif);font-size:34px;line-height:1;color:var(--bone);padding:8px 12px 10px;background:rgba(11,12,14,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .frame .tag{position:absolute;bottom:0;left:0;right:0;padding:40px 18px 14px;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:rgba(240,236,228,.85);background:linear-gradient(to top,rgba(11,12,14,.78),transparent)}
+  .body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1;border-top:1px solid var(--line)}
+  .body h2{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.05}
+  .body p{margin-top:10px;color:var(--muted);font-size:14.5px;flex:1}
+  .open{display:inline-flex;align-items:center;gap:10px;margin-top:20px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--bone)}
+  .open::after{content:"";width:28px;height:1px;background:var(--copper);transition:width .25s}
+  .plate:hover .open::after{width:44px}
+  footer{border-top:1px solid var(--line);padding:22px 0 32px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  @media (min-width:900px){
+    .wrap{padding:0 40px}
+    .hero{padding:96px 0 60px}
+    .grid{grid-template-columns:repeat(3,1fr);gap:28px;padding-bottom:96px}
+  }
 </style>
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <img src="assets/logo-scarab-amp-256.webp" alt="Scarab Amp" width="104" height="104">
-      <h1>Three simple styles</h1>
-      <p>Tap any one to open it. Inside each style, use the small bar at the bottom to switch between them.</p>
-    </header>
+    <div class="top">
+      <a class="brand" href="index.html"><img src="assets/logo-scarab-amp-256.webp" alt="Scarab Amp" width="34" height="34"><span>Scarab Amp</span></a>
+      <span class="idx">Design directions</span>
+    </div>
 
-    <a class="card" href="style-1.html">
-      <div class="thumb"><img src="assets/amp-cabinet-badge.webp" alt="" width="1152" height="864"></div>
-      <div class="body">
-        <h2><span>1</span> · Dark Studio</h2>
-        <p>A full-screen amp photo with a few quiet words over it, then a calm scroll through the story and what’s on the bench.</p>
-        <span class="btn">Open Style 1</span>
-      </div>
-    </a>
+    <section class="hero">
+      <p class="eyebrow">Site previews · Three directions</p>
+      <h1>Three ways to show<br><em>the same bench.</em></h1>
+      <p>Each direction uses the real Scarab Amp photographs and the same story, told with a different voice. Open any one to see it in full, then use the small bar at the bottom of each page to switch between them.</p>
+    </section>
 
-    <a class="card" href="style-2.html">
-      <div class="thumb light"><img src="assets/amp-backplate-serial.webp" alt="" width="1152" height="864"></div>
-      <div class="body">
-        <h2><span>2</span> · Warm Gallery</h2>
-        <p>Light, airy cream paper with serif type, like a small luthier’s gallery, with a short note from Chris.</p>
-        <span class="btn">Open Style 2</span>
-      </div>
-    </a>
+    <section class="grid" aria-label="Style previews">
+      <a class="plate" href="style-1.html">
+        <div class="frame">
+          <img src="assets/real-head-sage.webp" alt="Scarab Amp head on a sage cabinet, Style 1 preview" width="1200" height="1600">
+          <span class="num">01</span>
+          <span class="tag">Dark · Cinematic · Serif</span>
+        </div>
+        <div class="body">
+          <h2>Cinematic Dark Monograph</h2>
+          <p>A near-black gallery with tall serif headlines and copper accents. Full-height photographs are numbered like plates in a book, so the amps feel like objects on display.</p>
+          <span class="open">Open Style 1</span>
+        </div>
+      </a>
 
-    <a class="card" href="style-3.html">
-      <div class="thumb"><img src="assets/logo-scarab-amp.webp" alt="" width="900" height="900" style="object-fit:contain;background:#171D23"></div>
-      <div class="body">
-        <h2><span>3</span> · Brand Slate</h2>
-        <p>The Scarab Amp logo colors, stripped down: emblem, one wide photo with a flat label, and an “Available now” spot.</p>
-        <span class="btn">Open Style 3</span>
-      </div>
-    </a>
+      <a class="plate" href="style-2.html">
+        <div class="frame">
+          <img src="assets/real-stack-sage.webp" alt="Scarab Amp head and sage cabinet stack, Style 2 preview" width="1200" height="1600">
+          <span class="num">02</span>
+          <span class="tag">Cream paper · Analog print</span>
+        </div>
+        <div class="body">
+          <h2>Warm Analog Print</h2>
+          <p>Warm cream paper, soft serif type, and sage and terracotta details, laid out like a printed lookbook. Numbered plates, a short spec list, and a personal note from Chris.</p>
+          <span class="open">Open Style 2</span>
+        </div>
+      </a>
+
+      <a class="plate" href="style-3.html">
+        <div class="frame">
+          <img src="assets/real-orange-cab.webp" alt="Vintage orange Filmosound 179 cabinet, Style 3 preview" width="1200" height="1600">
+          <span class="num">03</span>
+          <span class="tag">Bold type · Teal &amp; gold</span>
+        </div>
+        <div class="body">
+          <h2>Bold Vintage Graphic</h2>
+          <p>Heavy display type, block color panels in the Scarab teal, charcoal, and gold, and mono-spaced labels. Poster-like and confident, with a clear spot for current builds.</p>
+          <span class="open">Open Style 3</span>
+        </div>
+      </a>
+    </section>
+
+    <footer>
+      <span>Scarab Amp · Built by Chris Lindquist</span>
+      <span>Preview only · Not for public indexing</span>
+    </footer>
   </div>
 </body>
 </html>

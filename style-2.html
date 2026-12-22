@@ -3,85 +3,219 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Scarab Amp — Style 2: Warm Gallery</title>
+<title>Scarab Amp — Style 2: Warm Analog Print</title>
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root{--paper:#F5F2EB;--ink:#1A1D20;--brass:#9A7B3E;--soft:#6b6760;--rule:#ddd6c8}
+  :root{--paper:#F4EFE6;--paper2:#EBE4D7;--esp:#1B1917;--sage:#6E8471;--terra:#B4623C;--soft:#6f685e;--hair:rgba(27,25,23,.18);--serif:'Instrument Serif',Georgia,serif;--sans:'DM Sans',Inter,system-ui,sans-serif}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--esp);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   img{display:block;max-width:100%}
   a{color:inherit}
-  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  .micro{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+  .wrap{max-width:1360px;margin:0 auto;padding:0 20px}
 
-  header.top{display:flex;justify-content:space-between;align-items:baseline;padding-top:28px;padding-bottom:56px}
-  .wordmark{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:19px;letter-spacing:.02em}
-  .top .by{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+  /* masthead */
+  .mast{padding-top:calc(18px + env(safe-area-inset-top))}
+  .mast .meta{display:flex;justify-content:space-between;gap:12px;padding:10px 0 12px;border-bottom:1px solid var(--esp);color:var(--soft)}
+  .mast .meta span{white-space:nowrap}
+  @media (max-width:420px){.mast .meta{font-size:10px;letter-spacing:.16em}}
+  .mast .meta span:nth-child(2){display:none}
+  .mast h1{font-family:var(--serif);font-weight:400;font-size:clamp(70px,20.4vw,300px);line-height:.86;letter-spacing:-.02em;text-align:center;padding:18px 0 14px;white-space:nowrap}
+  .mast h1 em{font-style:italic;color:var(--terra)}
+  .mast .sub{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0 14px;border-top:1px solid var(--esp);border-bottom:1px solid var(--hair)}
+  .mast .sub .deck{font-family:var(--serif);font-style:italic;font-size:clamp(18px,4.6vw,26px);line-height:1.2}
+  .mast .sub a{text-decoration:none;border-bottom:1px solid var(--terra);padding-bottom:2px}
 
-  h1{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(40px,10.5vw,84px);line-height:1.04;letter-spacing:-.015em;max-width:14ch}
-  h1 em{font-style:italic;color:var(--brass)}
-  .lede{margin-top:22px;max-width:40ch;color:var(--soft);font-size:16px}
+  /* hero plate */
+  .plate{padding:22px 0 0}
+  .plate figure{position:relative;background:var(--paper2);padding:10px;border:1px solid var(--hair)}
+  .plate .ph{position:relative;overflow:hidden;aspect-ratio:3/4;cursor:zoom-in}
+  .plate .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+  .tag{position:absolute;left:22px;bottom:22px;background:var(--paper);color:var(--esp);padding:10px 14px 9px;display:flex;gap:14px;align-items:baseline;border:1px solid var(--hair)}
+  .tag b{font-family:var(--serif);font-weight:400;font-style:italic;font-size:20px}
+  .tag span{color:var(--soft)}
+  .plate .beside{display:none}
 
-  figure.plate{margin-top:56px}
-  .frame{background:#fff;padding:14px;box-shadow:0 1px 0 var(--rule),0 18px 40px -28px rgba(26,29,32,.35)}
-  .frame img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-  figcaption{margin-top:16px;display:flex;justify-content:space-between;gap:16px;font-size:13px;color:var(--soft)}
-  figcaption span{white-space:nowrap}figcaption span:last-child{white-space:normal;text-align:right}figcaption span:first-child{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:16px;color:var(--ink)}
+  /* lookbook */
+  .look-head{margin-top:96px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--esp);padding-bottom:12px}
+  .look-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,8vw,64px);line-height:1}
+  .look-head h2 em{font-style:italic;color:var(--sage)}
+  .look{display:grid;gap:64px;padding-top:40px}
+  .item figure{position:relative}
+  .item .ph{overflow:hidden;background:var(--paper2);cursor:zoom-in;aspect-ratio:3/4}
+  .item .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .item .ph:hover img{transform:scale(1.025)}
+  .num{display:grid;grid-template-columns:auto 1fr;gap:18px;margin-top:16px;padding-top:14px;border-top:1px solid var(--hair);align-items:start}
+  .num .n{font-family:var(--serif);font-size:44px;line-height:.8;color:var(--terra)}
+  .num h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.05}
+  .num p{color:var(--soft);font-size:14px;margin-top:4px}
 
-  .note{margin:120px auto 0;max-width:620px}
-  .note .label{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:22px}
-  .note p{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(22px,5.6vw,32px);line-height:1.42}
-  .note .sig{margin-top:26px;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:18px;color:var(--soft)}
+  /* quote */
+  .quote{margin-top:110px;padding:72px 0;border-top:1px solid var(--esp);border-bottom:1px solid var(--esp);display:grid;gap:28px}
+  .quote .micro{color:var(--sage)}
+  .quote blockquote{font-family:var(--serif);font-weight:400;font-size:clamp(38px,9vw,92px);line-height:1.0;letter-spacing:-.01em;max-width:18ch}
+  .quote blockquote em{font-style:italic;color:var(--terra)}
+  .quote .sig{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--soft)}
 
-  .detail{margin:120px 0 0 auto;max-width:720px}
-  .detail .frame{padding:10px}
+  /* inquiry band */
+  .inquire{margin-top:0;background:var(--esp);color:var(--paper);padding:88px 20px calc(130px + env(safe-area-inset-bottom));margin-top:110px}
+  .inquire .in{max-width:1360px;margin:0 auto;display:grid;gap:36px}
+  .inquire .micro{color:#c9a58f}
+  .inquire h2{font-family:var(--serif);font-weight:400;font-size:clamp(46px,11vw,120px);line-height:.92;margin-top:16px}
+  .inquire h2 em{font-style:italic;color:#d9a07f}
+  .inquire p{color:#bdb5a8;max-width:38ch;font-size:15px}
+  .inquire a.cta{display:inline-flex;align-items:center;gap:14px;justify-self:start;margin-top:26px;padding:16px 32px;border:1px solid #d9a07f;color:var(--paper);text-decoration:none;transition:background .3s,color .3s}
+  .inquire a.cta:hover{background:#d9a07f;color:var(--esp)}
+  .inquire .foot{margin-top:40px;padding-top:20px;border-top:1px solid rgba(244,239,230,.18);display:flex;justify-content:between;justify-content:space-between;color:#9d958a}
 
-  .contact{margin:120px 0 0;padding:64px 0 calc(120px + env(safe-area-inset-bottom));border-top:1px solid var(--rule);text-align:center}
-  .contact p{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(22px,5.6vw,30px)}
-  .contact a{display:inline-block;margin-top:14px;color:var(--brass);text-underline-offset:6px;text-decoration-thickness:1px;font-size:17px}
+  .lb{position:fixed;inset:0;z-index:50;background:rgba(27,25,23,.94);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+  .lb.open{opacity:1;visibility:visible}
+  .lb img{max-width:100%;max-height:88vh;width:auto;height:auto}
+  .lb button{position:absolute;top:calc(16px + env(safe-area-inset-top));right:18px;background:none;border:1px solid rgba(244,239,230,.35);color:var(--paper);width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer}
+  .lb .lbcap{position:absolute;bottom:calc(18px + env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:#cfc7ba}
 
-  .switch{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:10;display:flex;gap:2px;padding:4px;background:rgba(245,242,235,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--rule);border-radius:999px;font-size:12px}
+  .switch{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:10;display:flex;gap:2px;padding:4px;background:rgba(244,239,230,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--hair);border-radius:999px;font-size:11px;letter-spacing:.08em}
   .switch a{padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--soft);white-space:nowrap}
-  .switch a.on{color:var(--paper);background:var(--ink)}
-  @media (min-width:900px){header.top{padding-top:40px;padding-bottom:88px}.frame{padding:22px}.note{margin-top:160px}.detail{margin-top:160px}}
+  .switch a.on{color:var(--paper);background:var(--esp)}
+
+  .js .rv{opacity:0;transform:translateY(22px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+  .js .rv.in{opacity:1;transform:none}
+  .mast h1{animation:rise 1.2s .1s cubic-bezier(.2,.7,.2,1) both}
+  .plate{animation:rise 1.3s .3s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.mast h1,.plate{animation:none}}
+
+  @media (min-width:760px){
+    .mast .meta span:nth-child(2){display:inline}
+  }
+  @media (min-width:900px){
+    .wrap{padding:0 44px}
+    .mast h1{padding:26px 0 18px}
+    .plate{padding-top:36px}
+    .plate .grid{display:grid;grid-template-columns:8fr 4fr;gap:44px;align-items:stretch}
+    .plate figure{padding:14px}
+    .plate .ph{aspect-ratio:4/5;max-height:86vh}
+    .plate .ph img{object-position:50% 42%}
+    .plate .beside{display:flex;flex-direction:column;justify-content:space-between;padding:8px 0 8px 0;border-top:1px solid var(--hair)}
+    .plate .beside .big{font-family:var(--serif);font-size:clamp(40px,4.4vw,68px);line-height:.98;margin-top:26px}
+    .plate .beside .big em{font-style:italic;color:var(--sage)}
+    .plate .beside p{color:var(--soft);font-size:15px;max-width:32ch;margin-top:18px}
+    .plate .beside ol{list-style:none;border-top:1px solid var(--hair)}
+    .plate .beside li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--hair);color:var(--soft)}
+    .plate .beside li b{color:var(--esp);font-weight:500}
+    .look-head{margin-top:150px}
+    .look{grid-template-columns:repeat(12,1fr);gap:40px;padding-top:56px;align-items:start}
+    .item.a{grid-column:1/6}
+    .item.b{grid-column:7/13;margin-top:140px}
+    .item.b .ph{aspect-ratio:4/5}
+    .item.c{grid-column:3/8;margin-top:20px}
+    .quote{margin-top:160px;padding:110px 0;grid-template-columns:3fr 9fr;gap:40px}
+    .inquire{margin-top:0;padding:130px 44px 150px}
+    .inquire .in{grid-template-columns:8fr 4fr;align-items:end}
+  }
 </style>
 </head>
 <body>
-  <header class="top wrap">
-    <div class="wordmark">Scarab Amp</div>
-    <div class="by">Chris Lindquist</div>
+  <header class="mast wrap">
+    <div class="meta micro"><span>Custom Filmosound 385s</span><span>Rebuilt by hand · A few at a time</span><span>By Chris Lindquist</span></div>
+    <h1>Scarab <em>Amp</em></h1>
+    <div class="sub">
+      <p class="deck">Projector amps, rebuilt as tube guitar amps.</p>
+      <a class="micro" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Inquire</a>
+    </div>
   </header>
 
+  <section class="plate wrap">
+    <div class="grid">
+      <figure>
+        <div class="ph" data-cap="Filmosound 385 head on a sage-green Filmosound 179 cab"><img src="assets/real-stack-sage.webp" alt="Wood-and-copper Filmosound 385 head stacked on a sage-green Filmosound 179 speaker cab" width="1200" height="1600" fetchpriority="high"></div>
+        <figcaption class="tag"><b>No. 01</b><span class="micro">Head &amp; sage 179 cab</span></figcaption>
+      </figure>
+      <aside class="beside">
+        <div>
+          <p class="micro" style="color:var(--sage);padding-top:16px">Plate I · The stack</p>
+          <p class="big">A projector amp, <em>given a second life.</em></p>
+          <p>Each Scarab Amp starts as a Bell &amp; Howell Filmosound 385 and is rebuilt by hand into a low-watt tube guitar amp with the warm, touch-sensitive feel of a 1950s tweed.</p>
+        </div>
+        <ol class="micro">
+          <li><span>Source</span><b>Filmosound 385</b></li>
+          <li><span>Voice</span><b>Low-watt tube</b></li>
+          <li><span>Feel</span><b>Clean to driven</b></li>
+          <li><span>Made</span><b>One at a time</b></li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
   <main class="wrap">
-    <h1>Old projector amps, <em>reborn</em> as tube guitar amps.</h1>
-    <p class="lede">Custom Filmosound 385 rebuilds, made a few at a time.</p>
-
-    <figure class="plate">
-      <div class="frame"><img src="assets/amp-cabinet-badge.webp" alt="A Scarab Amp badge on a black amplifier cabinet" width="1152" height="864"></div>
-      <figcaption><span>Scarab Amp</span><span>Example photo, until Chris’s own arrives</span></figcaption>
-    </figure>
-
-    <section class="note">
-      <p class="label">A note from the builder</p>
-      <p>I only ever have a few amps going at once. I sell the ones that are finished, then go looking for the next good Filmosound 385 to rebuild. Each one is a little different, and each one is built by hand.</p>
-      <p class="sig">— Chris</p>
+    <div class="look-head rv"><h2>From the <em>lookbook</em></h2><span class="micro" style="color:var(--soft)">Three views · The bench</span></div>
+    <section class="look">
+      <article class="item a rv">
+        <figure><div class="ph" data-cap="01 · Wood &amp; copper head on a tan Filmosound cab"><img src="assets/real-head-tan.webp" alt="Wood-and-copper Filmosound 385 head on a tan Filmosound speaker cab, vintage guitars on the wall above" width="1200" height="1600" loading="lazy"></div></figure>
+        <div class="num"><span class="n">01</span><div><h3>Wood &amp; copper head</h3><p>The Filmosound 385 chassis set into a wood-and-copper frame, resting on a tan cab.</p></div></div>
+      </article>
+      <article class="item b rv">
+        <figure><div class="ph" data-cap="02 · In the studio, mic’d up and ready to play"><img src="assets/real-studio-rig.webp" alt="Chris’s studio: mic’d-up Filmosound amps, sage and tan cabs, pedals on the rug and vintage guitars on the wall" width="1200" height="1600" loading="lazy"></div></figure>
+        <div class="num"><span class="n">02</span><div><h3>In the studio</h3><p>Sage and tan cabs, mic’d up among the vintage guitars, ready to play.</p></div></div>
+      </article>
+      <article class="item c rv">
+        <figure><div class="ph" data-cap="03 · Bare chassis, plugged in and dialed"><img src="assets/real-chassis-plugged.webp" alt="Bare chrome Filmosound chassis with exposed tubes, plugged in with a red guitar cable" width="1200" height="1600" loading="lazy"></div></figure>
+        <div class="num"><span class="n">03</span><div><h3>Bare chassis</h3><p>Out of the wood frame: chrome chassis, exposed tubes, plugged in and dialed.</p></div></div>
+      </article>
     </section>
 
-    <figure class="detail">
-      <div class="frame"><img src="assets/amp-backplate-serial.webp" alt="Back of a hand-rebuilt Scarab Amp with tubes above" width="1152" height="864" loading="lazy"></div>
-      <figcaption><span>Hand-rebuilt, and numbered</span><span>Example photo</span></figcaption>
-    </figure>
-
-    <section class="contact">
-      <p>Ask what’s on the bench right now.</p>
-      <a href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Email Chris</a>
+    <section class="quote rv">
+      <p class="micro">A note from Chris</p>
+      <div>
+        <blockquote>I only ever have a few going at once. I sell the ones that are finished, <em>then go looking for the next.</em></blockquote>
+        <p class="sig" style="margin-top:26px">— Chris Lindquist</p>
+      </div>
     </section>
   </main>
 
+  <footer class="inquire">
+    <div class="in">
+      <div>
+        <p class="micro">Inquiries</p>
+        <h2>Ask what’s <em>on the bench.</em></h2>
+      </div>
+      <div>
+        <p>What’s available changes as amps are finished and new donor amps are found. Write to Chris to hear what’s ready now.</p>
+        <a class="cta micro" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Email Chris <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="in foot micro" style="margin-top:64px"><span>Scarab Amp</span><span>By Chris Lindquist</span></div>
+  </footer>
+
+  <div class="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" aria-label="Close">×</button><img alt=""><p class="lbcap micro"></p></div>
+
   <nav class="switch" aria-label="Choose a style">
-    <a href="styles.html">All</a><a href="style-1.html">Style 1</a><a href="style-2.html" class="on" aria-current="page">Style 2</a><a href="style-3.html">Style 3</a>
+    <a href="styles.html">All</a><a href="style-1.html">1</a><a href="style-2.html" class="on" aria-current="page">2</a><a href="style-3.html">3</a>
   </nav>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var rv=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    rv.forEach(function(el){io.observe(el);});
+  } else { rv.forEach(function(el){el.classList.add('in');}); }
+  var lb=document.querySelector('.lb'), li=lb.querySelector('img'), lc=lb.querySelector('.lbcap'), last=null;
+  function open(img,cap){li.src=img.currentSrc||img.src;li.alt=img.alt;lc.textContent=cap||'';lb.classList.add('open');last=document.activeElement;lb.querySelector('button').focus();}
+  function close(){lb.classList.remove('open');if(last&&last.focus)last.focus();}
+  document.querySelectorAll('[data-cap]').forEach(function(f){
+    var img=f.querySelector('img');
+    f.style.cursor='zoom-in';
+    f.addEventListener('click',function(){open(img,f.getAttribute('data-cap'));});
+  });
+  lb.addEventListener('click',function(e){if(e.target!==li)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
 </body>
 </html>
