@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scarab Amp — Style 2: Warm Gallery</title>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F5F2EB;--ink:#1A1D20;--brass:#9A7B3E;--soft:#6b6760;--rule:#ddd6c8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+
+  header.top{display:flex;justify-content:space-between;align-items:baseline;padding-top:28px;padding-bottom:56px}
+  .wordmark{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:19px;letter-spacing:.02em}
+  .top .by{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+
+  h1{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(40px,10.5vw,84px);line-height:1.04;letter-spacing:-.015em;max-width:14ch}
+  h1 em{font-style:italic;color:var(--brass)}
+  .lede{margin-top:22px;max-width:40ch;color:var(--soft);font-size:16px}
+
+  figure.plate{margin-top:56px}
+  .frame{background:#fff;padding:14px;box-shadow:0 1px 0 var(--rule),0 18px 40px -28px rgba(26,29,32,.35)}
+  .frame img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  figcaption{margin-top:16px;display:flex;justify-content:space-between;gap:16px;font-size:13px;color:var(--soft)}
+  figcaption span{white-space:nowrap}figcaption span:last-child{white-space:normal;text-align:right}figcaption span:first-child{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:16px;color:var(--ink)}
+
+  .note{margin:120px auto 0;max-width:620px}
+  .note .label{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:22px}
+  .note p{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(22px,5.6vw,32px);line-height:1.42}
+  .note .sig{margin-top:26px;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:18px;color:var(--soft)}
+
+  .detail{margin:120px 0 0 auto;max-width:720px}
+  .detail .frame{padding:10px}
+
+  .contact{margin:120px 0 0;padding:64px 0 calc(120px + env(safe-area-inset-bottom));border-top:1px solid var(--rule);text-align:center}
+  .contact p{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(22px,5.6vw,30px)}
+  .contact a{display:inline-block;margin-top:14px;color:var(--brass);text-underline-offset:6px;text-decoration-thickness:1px;font-size:17px}
+
+  .switch{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:10;display:flex;gap:2px;padding:4px;background:rgba(245,242,235,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--rule);border-radius:999px;font-size:12px}
+  .switch a{padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--soft);white-space:nowrap}
+  .switch a.on{color:var(--paper);background:var(--ink)}
+  @media (min-width:900px){header.top{padding-top:40px;padding-bottom:88px}.frame{padding:22px}.note{margin-top:160px}.detail{margin-top:160px}}
+</style>
+</head>
+<body>
+  <header class="top wrap">
+    <div class="wordmark">Scarab Amp</div>
+    <div class="by">Chris Lindquist</div>
+  </header>
+
+  <main class="wrap">
+    <h1>Old projector amps, <em>reborn</em> as tube guitar amps.</h1>
+    <p class="lede">Custom Filmosound 385 rebuilds, made a few at a time.</p>
+
+    <figure class="plate">
+      <div class="frame"><img src="assets/amp-cabinet-badge.webp" alt="A Scarab Amp badge on a black amplifier cabinet" width="1152" height="864"></div>
+      <figcaption><span>Scarab Amp</span><span>Example photo, until Chris’s own arrives</span></figcaption>
+    </figure>
+
+    <section class="note">
+      <p class="label">A note from the builder</p>
+      <p>I only ever have a few amps going at once. I sell the ones that are finished, then go looking for the next good Filmosound 385 to rebuild. Each one is a little different, and each one is built by hand.</p>
+      <p class="sig">— Chris</p>
+    </section>
+
+    <figure class="detail">
+      <div class="frame"><img src="assets/amp-backplate-serial.webp" alt="Back of a hand-rebuilt Scarab Amp with tubes above" width="1152" height="864" loading="lazy"></div>
+      <figcaption><span>Hand-rebuilt, and numbered</span><span>Example photo</span></figcaption>
+    </figure>
+
+    <section class="contact">
+      <p>Ask what’s on the bench right now.</p>
+      <a href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Email Chris</a>
+    </section>
+  </main>
+
+  <nav class="switch" aria-label="Choose a style">
+    <a href="styles.html">All</a><a href="style-1.html">Style 1</a><a href="style-2.html" class="on" aria-current="page">Style 2</a><a href="style-3.html">Style 3</a>
+  </nav>
+</body>
+</html>

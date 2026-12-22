@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scarab Amp — Style 1: Dark Studio</title>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0c0d0f;--ink:#f2efe9;--muted:#a7a39b;--line:rgba(242,239,233,.14)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+
+  .hero{position:relative;height:100vh;height:100svh;min-height:520px;overflow:hidden}
+  .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+  .hero::after{content:"";position:absolute;inset:0;background:rgba(6,7,9,.5)}
+  .hero::before{content:"";position:absolute;left:0;right:0;top:0;height:42%;z-index:1;background:rgba(6,7,9,.3)}
+  .hero-text{position:absolute;left:0;right:0;top:0;z-index:2;padding:calc(44px + env(safe-area-inset-top)) 28px 0;text-align:center}
+  .hero-text .mark{width:52px;height:52px;margin:0 auto 18px;border-radius:10px}
+  h1{font-weight:300;font-size:clamp(34px,9vw,64px);letter-spacing:.22em;text-transform:uppercase;line-height:1.1;text-indent:.22em}
+  .hero-text p{margin:16px auto 0;max-width:34ch;font-size:clamp(15px,4vw,18px);color:rgba(242,239,233,.86);letter-spacing:.01em}
+
+  main{max-width:720px;margin:0 auto;padding:0 28px}
+  section{padding:96px 0;border-bottom:1px solid var(--line)}
+  .label{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:22px;font-weight:400}
+  .story p{font-size:clamp(20px,5.2vw,27px);line-height:1.5;font-weight:300;letter-spacing:-.005em}
+
+  .slot{margin-top:8px}
+  .slot + .slot{margin-top:56px}
+  .slot figure{position:relative;background:#16181b;aspect-ratio:4/3;overflow:hidden}
+  .slot img{width:100%;height:100%;object-fit:cover;opacity:.72}
+  .tag{position:absolute;left:14px;bottom:14px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(242,239,233,.85);background:rgba(8,9,11,.62);padding:6px 10px;border:1px solid rgba(242,239,233,.18)}
+  .slot figcaption{margin-top:14px;color:var(--muted);font-size:15px}
+
+  footer{padding:88px 28px calc(120px + env(safe-area-inset-bottom));text-align:center}
+  footer p{font-size:clamp(17px,4.4vw,20px);color:rgba(242,239,233,.88)}
+  footer a.mail{display:inline-block;margin-top:10px;color:var(--ink);text-underline-offset:6px;text-decoration-thickness:1px}
+  footer small{display:block;margin-top:48px;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+
+  .switch{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:10;display:flex;gap:2px;padding:4px;background:rgba(12,13,15,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px;font-size:12px;letter-spacing:.04em}
+  .switch a{padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--muted);white-space:nowrap}
+  .switch a.on{color:var(--bg);background:var(--ink)}
+  @media (min-width:900px){.hero img{object-position:50% 0%}.hero-text{padding-top:44px} section{padding:140px 0} main{padding:0 40px}}
+</style>
+</head>
+<body>
+  <header class="hero">
+    <img src="assets/amp-cabinet-badge.webp" alt="A Scarab Amp badge on a black amplifier cabinet" width="1152" height="864">
+    <div class="hero-text">
+      <h1>Scarab Amp</h1>
+      <p>Vintage Bell &amp; Howell Filmosound 385s, rebuilt one at a time into low-watt tube guitar amps.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="story">
+      <p class="label">The idea</p>
+      <p>Every Scarab Amp begins as a Bell &amp; Howell Filmosound 385 projector amplifier, taken apart and rebuilt by hand into a low-watt tube guitar amp with the warm, touch-sensitive feel of a 1950s tweed. It stays clean and clear under a soft touch, then eases into smooth drive as you dig in with the pick. Chris Lindquist builds them one at a time, a few at a time, as he finds good donor amps.</p>
+    </section>
+
+    <section>
+      <p class="label">On the bench</p>
+      <div class="slot">
+        <figure>
+          <img src="assets/amp-cabinet-badge.webp" alt="Example photo of a Scarab Amp cabinet" width="1152" height="864" loading="lazy">
+          <span class="tag">Example · awaiting Chris’s photo</span>
+        </figure>
+        <figcaption>The next finished amp will be shown here.</figcaption>
+      </div>
+      <div class="slot">
+        <figure>
+          <img src="assets/amp-backplate-serial.webp" alt="Example photo of the back of a hand-rebuilt Scarab Amp" width="1152" height="864" loading="lazy">
+          <span class="tag">Example · awaiting Chris’s photo</span>
+        </figure>
+        <figcaption>Each one is hand-rebuilt and numbered.</figcaption>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Interested in what’s available?</p>
+    <a class="mail" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Email Chris</a>
+    <small>Scarab Amp · Built by Chris Lindquist</small>
+  </footer>
+
+  <nav class="switch" aria-label="Choose a style">
+    <a href="styles.html">All</a><a href="style-1.html" class="on" aria-current="page">Style 1</a><a href="style-2.html">Style 2</a><a href="style-3.html">Style 3</a>
+  </nav>
+</body>
+</html>

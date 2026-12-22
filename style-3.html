@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scarab Amp — Style 3: Brand Slate</title>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--char:#171D23;--slate:#222B33;--teal:#1A9E9A;--gold:#C9A55A;--white:#fff;--muted:#aab3bb}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--char);color:var(--white);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+  header{padding:36px 0 28px;text-align:center}
+  header img{width:132px;height:132px;margin:0 auto;border-radius:18px}
+
+  .photo{position:relative;background:var(--slate)}
+  .photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .label{position:relative;background:var(--char);border-top:3px solid var(--teal);padding:14px 18px;max-width:100%}
+  .label strong{display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(15px,4vw,22px);letter-spacing:.01em;line-height:1.25}
+  .label span{display:block;margin-top:3px;font-size:13px;color:var(--gold);letter-spacing:.06em}
+
+  .story{max-width:640px;margin:0 auto;padding:80px 22px;text-align:center}
+  .story h1{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(26px,6.6vw,40px);line-height:1.18;margin-bottom:20px}
+  .story h1 span{color:var(--teal)}
+  .story p{color:#d5dade;font-size:17px}
+
+  .avail{background:var(--slate);padding:72px 0 80px}
+  .avail h2,.kicker{font-family:Montserrat,sans-serif}
+  .kicker{text-align:center;font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:28px}
+  .slot{max-width:620px;margin:0 auto;background:var(--char);border:1px solid rgba(255,255,255,.08)}
+  .slot .ph{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;border-bottom:1px solid rgba(255,255,255,.08);color:var(--muted);text-align:center;padding:24px}
+  .slot .ph img{width:72px;height:72px;border-radius:12px;opacity:.55}
+  .slot .ph p{font-size:14px}
+  .slot .meta{padding:20px 22px}
+  .slot .meta h3{font-family:Montserrat,sans-serif;font-weight:700;font-size:18px}
+  .slot .meta p{color:var(--muted);font-size:15px;margin-top:4px}
+
+  .contact{padding:80px 22px calc(124px + env(safe-area-inset-bottom));text-align:center}
+  .contact p{font-family:Montserrat,sans-serif;font-weight:700;font-size:clamp(20px,5vw,26px);margin-bottom:24px}
+  .btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-family:Montserrat,sans-serif;font-weight:700;font-size:15px;letter-spacing:.04em;padding:15px 34px;border-radius:4px}
+  .contact small{display:block;margin-top:48px;color:var(--muted);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+
+  .switch{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:10;display:flex;gap:2px;padding:4px;background:rgba(23,29,35,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12);border-radius:999px;font-size:12px}
+  .switch a{padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--muted);white-space:nowrap}
+  .switch a.on{color:var(--char);background:var(--gold)}
+  @media (min-width:900px){header{padding:52px 0 40px}header img{width:160px;height:160px}.label{padding:20px 28px}.photo img{aspect-ratio:2/1;max-height:62vh;object-position:50% 45%}.story{padding:112px 22px}}
+</style>
+</head>
+<body>
+  <header>
+    <img src="assets/logo-scarab-amp.webp" alt="Scarab Amp" width="160" height="160">
+  </header>
+
+  <div class="wrap">
+    <figure class="photo">
+      <img src="assets/amp-cabinet-badge.webp" alt="A Scarab Amp badge on a black amplifier cabinet" width="1152" height="864">
+      <figcaption class="label">
+        <strong>Custom Filmosound 385 Tube Amps</strong>
+        <span>Built by Chris Lindquist</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <section class="story">
+    <h1>A few at a time, <span>built by hand.</span></h1>
+    <p>Chris turns vintage Bell &amp; Howell Filmosound 385 amplifiers into low-watt tube guitar amps with the feel of a 1950s tweed: touch-sensitive, clean to driven. He sells the ones he has finished and finds more donor amps as he goes, so what’s available changes.</p>
+  </section>
+
+  <section class="avail">
+    <p class="kicker">Available now</p>
+    <div class="wrap">
+      <article class="slot">
+        <div class="ph">
+          <img src="assets/logo-scarab-amp-256.webp" alt="" width="72" height="72" loading="lazy">
+          <p>Placeholder, waiting on Chris’s first real amp photo</p>
+        </div>
+        <div class="meta">
+          <h3>Next finished amp</h3>
+          <p>Photo, details, and price will go here.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact">
+    <p>Want to know what’s available?</p>
+    <a class="btn" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Email Chris</a>
+    <small>Scarab Amp</small>
+  </section>
+
+  <nav class="switch" aria-label="Choose a style">
+    <a href="styles.html">All</a><a href="style-1.html">Style 1</a><a href="style-2.html">Style 2</a><a href="style-3.html" class="on" aria-current="page">Style 3</a>
+  </nav>
+</body>
+</html>
