@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Mrs+Saint+Delafield&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{--bg:#0B0C0E;--bone:#F0ECE4;--copper:#C87D4B;--muted:#9b968d;--hair:rgba(240,236,228,.14);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Space Grotesk',Inter,system-ui,sans-serif}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -52,7 +52,6 @@
   .warranty h2 em{font-style:italic;color:var(--copper)}
   .warranty p.txt2{color:var(--muted);font-size:15.5px;line-height:1.75;max-width:44ch}
   .warranty a.more{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:6px;color:var(--bone);text-decoration:none;font-size:12px;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid var(--copper);justify-self:start}
-  footer .foot-meta a{color:var(--bone);text-decoration:none;border-bottom:1px solid var(--copper);display:inline-flex;align-items:center;min-height:44px;padding:0 2px}
 
   /* hero */
   .hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#07080a}
@@ -112,13 +111,20 @@
 
   footer{margin-top:110px;background:#07080a;border-top:1px solid var(--hair);padding:96px 22px calc(72px + env(safe-area-inset-bottom));text-align:center}
   footer .micro{color:var(--copper)}
-  footer .emblem{width:132px;height:auto;margin:0 auto 34px}
   footer h2{font-family:var(--serif);font-weight:400;font-size:clamp(42px,10vw,92px);line-height:1;margin:22px auto 0;max-width:14ch}
   footer h2 em{font-style:italic}
   footer p.note{margin:22px auto 0;color:var(--muted);max-width:38ch;font-size:15px}
   footer a.cta{display:inline-flex;align-items:center;gap:14px;margin-top:40px;padding:16px 34px;border:1px solid var(--copper);color:var(--bone);text-decoration:none;font-size:12px;letter-spacing:.26em;text-transform:uppercase;transition:background .3s,color .3s}
   footer a.cta:hover{background:var(--copper);color:#0B0C0E}
-  footer .foot-meta{margin-top:72px;padding-top:22px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;color:var(--muted);max-width:1320px;margin-left:auto;margin-right:auto}
+  footer .foot-bar{margin:72px auto 0;padding-top:32px;border-top:1px solid var(--hair);max-width:1320px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:26px 28px}
+  footer .foot-logo{display:block;line-height:0;justify-self:start}
+  footer .foot-logo img{height:64px;width:auto}
+  footer .foot-menu{display:grid;grid-template-columns:auto auto;justify-content:center;justify-items:start;column-gap:26px}
+  footer .foot-menu a{display:inline-flex;align-items:center;min-height:44px;color:var(--bone);text-decoration:none;font-size:11px;letter-spacing:.2em;text-transform:uppercase;transition:color .3s}
+  footer .foot-menu a:hover{color:var(--copper)}
+  footer .foot-by{grid-column:1/-1;margin:0;display:flex;align-items:center;justify-content:center;gap:14px;white-space:nowrap}
+  footer .foot-by .micro{color:var(--muted)}
+  footer .foot-by .sig{font-family:"Mrs Saint Delafield",cursive;font-size:clamp(33px,9.6vw,44px);line-height:1.3;color:var(--bone);padding:0 20px 0 4px}
 
   /* lightbox */
   .lb{position:fixed;inset:0;z-index:50;background:rgba(5,6,7,.94);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
@@ -162,8 +168,7 @@
     .wide figure.ph{aspect-ratio:4/3;max-width:1040px;margin:0 auto}
     .wide figure.ph img{object-position:50% 62%}
     .wide .cap{max-width:1040px;margin-left:auto;margin-right:auto}
-    footer{margin-top:170px;padding-top:120px}
-    footer .emblem{width:156px;margin-bottom:42px}
+    footer{margin-top:170px;padding:120px 48px 48px}
   }
 
   @media (min-width:900px) and (max-width:1415px){.intro,.spread,.pair,.wide{padding-left:48px;padding-right:48px}}
@@ -174,6 +179,13 @@
     .spread, .pair, .wide{padding-left:0;padding-right:0}
     .spread .txt, .wide .cap, .pair .cap{padding-left:22px;padding-right:22px}
     .hero h1{font-size:clamp(50px,14vw,72px)}
+  }
+  @media (min-width:600px){footer .foot-menu{display:flex;gap:30px}}
+  @media (min-width:1180px){
+    footer .foot-bar{grid-template-columns:1fr auto 1fr;gap:32px;margin-top:96px;padding-top:36px}
+    footer .foot-logo img{height:84px}
+    footer .foot-menu{display:flex;gap:36px}
+    footer .foot-by{grid-column:auto;justify-content:flex-end}
   }
 </style>
 </head>
@@ -256,12 +268,15 @@
   </main>
 
   <footer>
-    <img class="emblem" src="assets/copper-emblem.webp" alt="Scarab Amp emblem" width="640" height="640">
     <p class="micro">Inquiries</p>
     <h2>Ask what’s <em>on the bench.</em></h2>
     <p class="note">Christian only has a few amps at a time. Send a note to hear what’s finished and what’s coming next.</p>
     <a class="cta" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Email Christian <span aria-hidden="true">→</span></a>
-    <div class="foot-meta micro"><span>Scarab Amp</span><a href="support.html">Support</a><span>Built by Christian Lindquist</span></div>
+    <div class="foot-bar">
+      <a class="foot-logo" href="#top"><img src="assets/copper-symbol.webp" alt="Scarab Amp, back to top" width="640" height="431"></a>
+      <nav class="foot-menu" aria-label="Footer"><a href="#work">The amps</a><a href="#warranty">Warranty</a><a href="support.html">Support</a><a href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Inquire</a></nav>
+      <p class="foot-by"><span class="micro">Built by</span> <span class="sig">Christian Lindquist</span></p>
+    </div>
   </footer>
 
   <div class="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" aria-label="Close">×</button><img alt=""><p class="lbcap micro"></p></div>
