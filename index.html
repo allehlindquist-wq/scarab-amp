@@ -210,6 +210,38 @@
     footer .foot-by{justify-content:center;margin-top:6px}
   }
   @media (max-width:899px){.pair .cap span,.wide .cap span{text-align:right}}
+
+  /* newsletter & notices band */
+  .news{max-width:1320px;margin:0 auto;padding:40px 22px 36px;text-align:left}
+  footer .news{border-top:1px solid var(--hair);margin-top:56px}
+  @media (min-width:900px){footer .news{margin-top:80px}}
+  .news-inner{display:grid;gap:22px}
+  .news .news-label{color:var(--copper);display:flex;align-items:center;gap:14px}
+  .news .news-label::before{content:"";width:28px;height:1px;background:var(--copper);flex:none}
+  .news-prompt{margin-top:12px;color:rgba(240,236,228,.84);font-size:15px;line-height:1.65;max-width:48ch}
+  .news-form{display:grid;gap:10px;align-content:end}
+  .news-row{display:flex;gap:10px;align-items:stretch}
+  .news input[type="email"]{flex:1 1 auto;min-width:0;width:100%;min-height:48px;font-family:var(--sans);font-size:16px;line-height:1.5;color:var(--bone);background:#101114;border:1px solid rgba(240,236,228,.2);border-radius:0;padding:13px 16px;transition:border-color .25s}
+  .news input[type="email"]:hover{border-color:rgba(240,236,228,.38)}
+  .news input[type="email"]:focus{border-color:var(--copper)}
+  .news input[type="email"]::placeholder{color:#9b968d;opacity:1}
+  .news input[aria-invalid="true"]{border-color:#e39a7a}
+  .news button{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 28px;border:1px solid var(--copper);background:transparent;color:var(--bone);font-family:var(--sans);font-size:12px;letter-spacing:.26em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s}
+  .news button:hover{background:var(--copper);color:#0B0C0E}
+  .news-msg{color:var(--muted);font-size:14px;line-height:1.6}
+  .news-msg.bad{color:#e39a7a}
+  .news-msg:empty{display:none}
+  .news .vh{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  footer .news + .foot-bar{border-top:1px solid var(--hair);margin-top:0;padding-top:28px}
+  @media (min-width:900px){
+    .news{padding:52px 48px 44px}
+    .news-inner{grid-template-columns:1fr minmax(340px,480px);align-items:end;gap:64px}
+    .news-prompt{font-size:15.5px}
+    footer .news + .foot-bar{padding-top:32px}
+  }
+  @media (max-width:599px){
+    footer .news + .foot-bar{padding-top:26px}
+  }
 </style>
 </head>
 <body>
@@ -217,7 +249,7 @@
     <a class="brand" href="#top" aria-label="Scarab Amp"><img src="assets/copper-symbol.webp" alt="Scarab Amp" width="640" height="431"></a>
     <nav class="links" aria-label="Site">
       <a class="inq" href="about.html">About</a>
-      <a class="inq" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Inquire</a>
+      <a class="inq" href="inquire.html">Inquire</a>
       <a class="inq" href="support.html">Support</a>
     </nav>
   </header>
@@ -295,10 +327,26 @@
     <p class="micro">Inquiries</p>
     <h2>Ask what’s <em>on the bench.</em></h2>
     <p class="note">Christian only has a few amps at a time. Send a note to hear what’s finished and what’s coming next.</p>
-    <a class="cta" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Email Christian <span aria-hidden="true">→</span></a>
+    <a class="cta" href="inquire.html">Inquire <span aria-hidden="true">→</span></a>
+    <div class="news">
+      <div class="news-inner">
+        <div class="news-copy">
+          <p class="micro news-label">Newsletter &amp; notices</p>
+          <p class="news-prompt">Monthly notes from the bench and early notice when an amp is ready.</p>
+        </div>
+        <form class="news-form" id="news-form" novalidate>
+          <label class="vh" for="news-email">Your email</label>
+          <div class="news-row">
+            <input id="news-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Your email" required aria-describedby="news-msg">
+            <button type="submit">Join</button>
+          </div>
+          <p class="news-msg" id="news-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
     <div class="foot-bar">
       <a class="foot-logo" href="#top"><img src="assets/copper-symbol.webp" alt="Scarab Amp, back to top" width="640" height="431"></a>
-      <nav class="foot-menu" aria-label="Footer"><a href="#work">The amps</a><a href="about.html">About</a><a href="#warranty">Warranty</a><a href="support.html">Support</a><a href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Inquire</a></nav>
+      <nav class="foot-menu" aria-label="Footer"><a href="#work">The amps</a><a href="about.html">About</a><a href="#warranty">Warranty</a><a href="support.html">Support</a><a href="inquire.html">Inquire</a></nav>
       <p class="foot-by"><span class="micro">Built by</span> <img class="sig" src="assets/signature.webp" width="760" height="185" alt="Christian Lindquist"></p>
     </div>
   </footer>
@@ -322,6 +370,28 @@
   });
   lb.addEventListener('click',function(e){if(e.target!==li)close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+
+<script>
+(function(){
+  var form = document.getElementById('news-form');
+  if(!form) return;
+  var input = document.getElementById('news-email');
+  var msg = document.getElementById('news-msg');
+  function show(text, bad){
+    msg.textContent = text;
+    msg.classList.toggle('bad', !!bad);
+    if(bad) input.setAttribute('aria-invalid','true'); else input.removeAttribute('aria-invalid');
+  }
+  input.addEventListener('input', function(){ if(input.getAttribute('aria-invalid')) show('', false); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = input.value.trim();
+    if(!v){ show('Please enter your email.', true); input.focus(); return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){ show('Please check your email address. It should look like name@example.com.', true); input.focus(); return; }
+    show('Thanks. Monthly notes and amp notices will begin when scarabamp.com launches. This preview does not save email addresses.', false);
+  });
 })();
 </script>
 </body>

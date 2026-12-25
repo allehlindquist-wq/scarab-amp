@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact &amp; Inquiries · Scarab Amp</title>
+<meta name="description" content="Contact Christian Lindquist at Scarab Amp. Ask about a rebuilt Filmosound 385 amp head, a vintage Jensen speaker cabinet, studio or press questions, or anything else.">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="canonical" href="https://allehlindquist-wq.github.io/scarab-amp/inquire.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scarab Amp">
+<meta property="og:title" content="Contact &amp; Inquiries · Scarab Amp">
+<meta property="og:description" content="Contact Christian Lindquist at Scarab Amp about an amp head, a speaker cabinet, studio or press questions, or anything else.">
+<meta property="og:url" content="https://allehlindquist-wq.github.io/scarab-amp/inquire.html">
+<meta property="og:image" content="https://allehlindquist-wq.github.io/scarab-amp/assets/real-head-sage.webp">
+<link rel="icon" type="image/png" href="favicon.png?v=3">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0B0C0E;--bone:#F0ECE4;--copper:#C87D4B;--muted:#9b968d;--hair:rgba(240,236,228,.14);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Space Grotesk',Inter,system-ui,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--bone);font-family:var(--sans);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+  .micro{font-family:var(--sans);font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500}
+  .skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--bone);color:var(--bg);padding:10px 16px;text-decoration:none}
+  .skip:focus{top:12px}
+
+  /* top bar (same as the main page) */
+  .bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(16px + env(safe-area-inset-top)) 22px 14px;}
+  .bar .brand{display:block;text-decoration:none;line-height:0}.bar .brand img{height:56px;width:auto}
+  .bar .links{margin-left:auto;display:flex;align-items:center;gap:22px}
+  .bar .inq{display:inline-flex;align-items:center;min-height:44px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;text-decoration:none;position:relative}
+  .bar .inq::after{content:"";position:absolute;left:0;right:0;bottom:9px;height:1px;background:var(--copper)}
+  .bar .inq[aria-current="page"]{color:var(--copper)}
+
+  .wrap{max-width:1320px;margin:0 auto;padding:0 22px}
+  .label{color:var(--copper);display:flex;align-items:center;gap:14px}
+  .label::before{content:"";width:28px;height:1px;background:var(--copper)}
+
+  /* page head */
+  .head{padding:calc(150px + env(safe-area-inset-top)) 0 56px}
+  .head h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,12vw,104px);line-height:.95;letter-spacing:-.015em;margin-top:20px}
+  .head h1 em{font-style:italic;color:#e9d9c8}
+  .head .sub{margin-top:22px;max-width:48ch;font-size:16px;line-height:1.7;color:rgba(240,236,228,.84)}
+
+  /* info sections */
+  .info{border-top:1px solid var(--hair);padding:56px 0;display:grid;gap:22px}
+  .info h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,7vw,52px);line-height:1.04}
+  .info h2 em{font-style:italic;color:var(--copper)}
+  .info p,.info li{color:var(--muted);font-size:15.5px;line-height:1.75}
+  .info .col p{max-width:52ch}
+  .info .col p + p{margin-top:14px}
+  .steps{list-style:none;counter-reset:s;display:grid;gap:18px;max-width:56ch}
+  .steps li{counter-increment:s;position:relative;padding-left:44px}
+  .steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:2px;font-size:12px;letter-spacing:.18em;color:var(--copper)}
+
+  /* form */
+  .req{border-top:1px solid var(--hair);padding:56px 0 20px;display:grid;gap:28px}
+  .req h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,7vw,52px);line-height:1.04;margin-top:18px}
+  .req h2 em{font-style:italic;color:var(--copper)}
+  .req .intro-note{color:var(--muted);font-size:15.5px;line-height:1.75;max-width:52ch;margin-top:16px}
+  form{display:grid;gap:24px;max-width:720px}
+  .field{display:grid;gap:8px}
+  .two{display:grid;gap:24px}
+  label{font-size:14px;letter-spacing:.04em;color:var(--bone)}
+  label .opt{color:var(--muted);font-size:13px;letter-spacing:.02em}
+  input,select,textarea{width:100%;min-height:48px;font-family:var(--sans);font-size:16px;line-height:1.5;color:var(--bone);background:#121316;border:1px solid rgba(240,236,228,.28);border-radius:2px;padding:12px 14px}
+  textarea{min-height:170px;resize:vertical}
+  select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--copper) 50%),linear-gradient(135deg,var(--copper) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:44px}
+  select option{background:#121316;color:var(--bone)}
+  input[type="date"]{color-scheme:dark}
+  input::placeholder,textarea::placeholder{color:#9b968d;opacity:1}
+  .field.bad input,.field.bad select,.field.bad textarea{border-color:#e39a7a}
+  .err{color:#e39a7a;font-size:14px;line-height:1.5}
+  .err:empty{display:none}
+  .summary{border:1px solid #e39a7a;padding:16px 18px;color:var(--bone);font-size:15px}
+  .summary[hidden]{display:none}
+  .summary p{color:#e39a7a;font-weight:500}
+  .summary ul{margin:8px 0 0 20px}
+  .summary a{color:var(--bone)}
+  .actions{display:grid;gap:16px;margin-top:6px}
+  button.send{justify-self:start;display:inline-flex;align-items:center;gap:14px;min-height:52px;padding:14px 34px;border:1px solid var(--copper);background:transparent;color:var(--bone);font-family:var(--sans);font-size:12px;letter-spacing:.26em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s}
+  button.send:hover{background:var(--copper);color:#0B0C0E}
+  .how{color:var(--muted);font-size:14.5px;line-height:1.7;max-width:56ch}
+  .fallback{color:var(--muted);font-size:14.5px;line-height:1.7;max-width:56ch}
+  .fallback a,.how a{color:var(--bone);text-decoration:none;border-bottom:1px solid var(--copper);display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+  .status{color:var(--bone);font-size:15px;line-height:1.7;max-width:56ch;border-left:2px solid var(--copper);padding-left:16px}
+  .status:empty{display:none}
+
+  footer{margin-top:90px;background:#07080a;border-top:1px solid var(--hair);padding:0 22px calc(48px + env(safe-area-inset-bottom));text-align:center}
+  footer .foot-bar{margin:0 auto;max-width:1320px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:26px 28px}
+  footer .foot-logo{display:block;line-height:0;justify-self:start}
+  footer .foot-logo img{height:64px;width:auto}
+  footer .foot-menu{display:grid;grid-template-columns:auto auto;justify-content:center;justify-items:start;column-gap:26px}
+  footer .foot-menu a{display:inline-flex;align-items:center;min-height:44px;color:var(--bone);text-decoration:none;font-size:11px;letter-spacing:.2em;text-transform:uppercase;transition:color .3s}
+  footer .foot-menu a:hover{color:var(--copper)}
+  footer .foot-by{grid-column:1/-1;margin:0;display:flex;align-items:center;justify-content:center;gap:14px;white-space:nowrap}
+  footer .foot-by .micro{color:var(--muted)}
+  footer .foot-by .sig{display:block;width:clamp(180px,50vw,204px);height:auto}
+
+  @media (min-width:640px){.two{grid-template-columns:1fr 1fr}}
+  @media (min-width:900px){
+    .bar{padding:20px 48px 16px}
+    .bar .brand img{height:84px}
+    .bar .links{gap:36px}
+    .wrap{padding:0 48px}
+    .head{padding-top:230px;padding-bottom:80px}
+    .head .sub{font-size:17px}
+    .info{grid-template-columns:5fr 7fr;gap:80px;padding:80px 0}
+    .req{grid-template-columns:5fr 7fr;gap:80px;padding-top:80px}
+    footer{margin-top:130px;padding:0 48px 44px}
+  }
+  @media (min-width:600px){footer .foot-menu{display:flex;gap:30px}}
+  @media (min-width:1180px){
+    footer .foot-bar{grid-template-columns:1fr auto 1fr;gap:32px;}
+    footer .foot-logo img{height:84px}
+    footer .foot-menu{display:flex;gap:36px}
+    footer .foot-by{grid-column:auto;justify-content:flex-end}
+  }
+
+  /* polish: restore side gutters lost to padding shorthands */
+  .head.wrap,.info.wrap,.req.wrap{padding-left:22px;padding-right:22px}
+  @media (min-width:900px){.head.wrap,.info.wrap,.req.wrap{padding-left:48px;padding-right:48px}}
+
+  /* polish: shared across pages */
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--copper);outline-offset:4px}
+  .bar .inq{transition:color .3s}
+  .bar .inq:hover{color:var(--copper)}
+  @media (min-width:900px){
+    .info{align-items:start}
+    .info > .label{padding-top:16px}
+  }
+  footer .foot-bar{width:100%;padding-left:22px;padding-right:22px}
+  footer{padding-left:0;padding-right:0}
+  footer h2,footer p.note,footer a.cta{margin-left:auto;margin-right:auto}
+  @media (min-width:900px){footer .foot-bar{padding-left:48px;padding-right:48px}}
+  @media (max-width:599px){
+    footer .foot-bar{display:flex;flex-direction:column;align-items:center;gap:22px;padding-top:4px}
+    footer .foot-logo{align-self:center}
+    footer .foot-menu{display:flex;flex-wrap:wrap;justify-content:center;max-width:250px;column-gap:26px;row-gap:0}
+    footer .foot-by{justify-content:center;margin-top:6px}
+  }
+
+  /* polish: form */
+  .two{align-items:end}
+  label{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+  label .opt{font-size:11px;letter-spacing:.12em;text-transform:none}
+  .field{gap:10px}
+  input,select,textarea{background:#101114;border:1px solid rgba(240,236,228,.2);border-radius:0;padding:13px 16px;transition:border-color .25s}
+  input:hover,select:hover,textarea:hover{border-color:rgba(240,236,228,.38)}
+  input:focus,select:focus,textarea:focus{border-color:var(--copper)}
+  textarea{padding-top:14px}
+  .actions{margin-top:10px;gap:18px}
+  @media (min-width:900px){.req > div > .label{margin-top:0}.req h2{margin-top:16px}}
+
+  /* newsletter & notices band */
+  .news{max-width:1320px;margin:0 auto;padding:40px 22px 36px;text-align:left}
+  .news-inner{display:grid;gap:22px}
+  .news .news-label{color:var(--copper);display:flex;align-items:center;gap:14px}
+  .news .news-label::before{content:"";width:28px;height:1px;background:var(--copper);flex:none}
+  .news-prompt{margin-top:12px;color:rgba(240,236,228,.84);font-size:15px;line-height:1.65;max-width:48ch}
+  .news-form{display:grid;gap:10px;align-content:end}
+  .news-row{display:flex;gap:10px;align-items:stretch}
+  .news input[type="email"]{flex:1 1 auto;min-width:0;width:100%;min-height:48px;font-family:var(--sans);font-size:16px;line-height:1.5;color:var(--bone);background:#101114;border:1px solid rgba(240,236,228,.2);border-radius:0;padding:13px 16px;transition:border-color .25s}
+  .news input[type="email"]:hover{border-color:rgba(240,236,228,.38)}
+  .news input[type="email"]:focus{border-color:var(--copper)}
+  .news input[type="email"]::placeholder{color:#9b968d;opacity:1}
+  .news input[aria-invalid="true"]{border-color:#e39a7a}
+  .news button{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 28px;border:1px solid var(--copper);background:transparent;color:var(--bone);font-family:var(--sans);font-size:12px;letter-spacing:.26em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s}
+  .news button:hover{background:var(--copper);color:#0B0C0E}
+  .news-msg{color:var(--muted);font-size:14px;line-height:1.6}
+  .news-msg.bad{color:#e39a7a}
+  .news-msg:empty{display:none}
+  .news .vh{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  footer .news + .foot-bar{border-top:1px solid var(--hair);margin-top:0;padding-top:28px}
+  @media (min-width:900px){
+    .news{padding:52px 48px 44px}
+    .news-inner{grid-template-columns:1fr minmax(340px,480px);align-items:end;gap:64px}
+    .news-prompt{font-size:15.5px}
+    footer .news + .foot-bar{padding-top:32px}
+  }
+  @media (max-width:599px){
+    footer .news + .foot-bar{padding-top:26px}
+  }
+</style>
+</head>
+<body>
+  <a class="skip" href="#request">Skip to the contact form</a>
+  <header class="bar">
+    <a class="brand" href="index.html" aria-label="Scarab Amp home"><img src="assets/copper-symbol.webp" alt="Scarab Amp" width="640" height="431"></a>
+    <nav class="links" aria-label="Site">
+      <a class="inq" href="about.html">About</a>
+      <a class="inq" href="inquire.html" aria-current="page">Inquire</a>
+      <a class="inq" href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="head wrap">
+      <p class="micro label">Contact &amp; inquiries</p>
+      <h1>Get in touch<br><em>with Christian.</em></h1>
+      <p class="sub">Ask about a rebuilt Filmosound 385 amp head, a vintage Jensen speaker cabinet, or what’s on the bench. Studio and press questions, and general messages, are welcome too. Christian Lindquist builds a few amps at a time in Portland, Oregon, and reads every message himself.</p>
+    </div>
+
+    <section class="req wrap" id="request" aria-labelledby="req-h">
+      <div>
+        <p class="micro label">Contact form</p>
+        <h2 id="req-h">Send Christian <em>a message.</em></h2>
+        <p class="intro-note">Fields marked optional can be left blank. Everything else helps Christian reply with what you need.</p>
+        <p class="intro-note">Already own a Scarab Amp and need help with it? Use the <a href="support.html" style="color:var(--bone);text-decoration:none;border-bottom:1px solid var(--copper)">support &amp; repairs form</a> instead.</p>
+      </div>
+
+      <form id="inquire-form" novalidate>
+        <div class="summary" id="summary" role="alert" tabindex="-1" hidden></div>
+
+        <div class="two">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+            <p class="err" id="name-err"></p>
+          </div>
+          <div class="field">
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-err">
+            <p class="err" id="email-err"></p>
+          </div>
+        </div>
+
+        <div class="two">
+          <div class="field">
+            <label for="phone">Phone <span class="opt">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+          <div class="field">
+            <label for="interest">Interested in</label>
+            <select id="interest" name="interest" required aria-describedby="interest-err">
+              <option value="">Please choose…</option>
+              <option value="Rebuilt 385 amp head">Rebuilt 385 amp head</option>
+              <option value="Vintage speaker cabinet">Vintage speaker cabinet</option>
+              <option value="Amp head &amp; speaker cabinet">Amp head &amp; speaker cabinet</option>
+              <option value="What’s currently on the bench">What’s currently on the bench</option>
+              <option value="Studio or press">Studio or press</option>
+              <option value="General question">General question</option>
+            </select>
+            <p class="err" id="interest-err"></p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="place">City / State <span class="opt">(optional)</span></label>
+          <input id="place" name="place" type="text" autocomplete="address-level2">
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required aria-describedby="message-err" placeholder="Tell Christian what you’re looking for, what guitars you play, or any questions."></textarea>
+          <p class="err" id="message-err"></p>
+        </div>
+
+        <div class="actions">
+          <button class="send" type="submit">Open email to Christian <span aria-hidden="true">→</span></button>
+          <p class="how">This button opens your email app with your message filled in. Nothing is sent until you press send there.</p>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+          <p class="fallback">If no email app opens, write to Christian directly at <a href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp%20inquiry">chrislindquist50@gmail.com</a> and include the details above.</p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="news">
+      <div class="news-inner">
+        <div class="news-copy">
+          <p class="micro news-label">Newsletter &amp; notices</p>
+          <p class="news-prompt">Monthly notes from the bench and early notice when an amp is ready.</p>
+        </div>
+        <form class="news-form" id="news-form" novalidate>
+          <label class="vh" for="news-email">Your email</label>
+          <div class="news-row">
+            <input id="news-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Your email" required aria-describedby="news-msg">
+            <button type="submit">Join</button>
+          </div>
+          <p class="news-msg" id="news-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <a class="foot-logo" href="index.html"><img src="assets/copper-symbol.webp" alt="Scarab Amp home" width="640" height="431"></a>
+      <nav class="foot-menu" aria-label="Footer"><a href="index.html#work">The amps</a><a href="about.html">About</a><a href="index.html#warranty">Warranty</a><a href="support.html">Support</a><a href="inquire.html" aria-current="page">Inquire</a></nav>
+      <p class="foot-by"><span class="micro">Built by</span> <img class="sig" src="assets/signature.webp" width="760" height="185" alt="Christian Lindquist"></p>
+    </div>
+  </footer>
+
+<script>
+(function(){
+  var TO = 'chrislindquist50@gmail.com';
+  var form = document.getElementById('inquire-form');
+  var summary = document.getElementById('summary');
+  var status = document.getElementById('status');
+  var checks = [
+    {id:'name', msg:function(v){return v ? '' : 'Please enter your name.';}},
+    {id:'email', msg:function(v){
+      if(!v) return 'Please enter your email so Christian can reply.';
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : 'Please check your email address. It should look like name@example.com.';
+    }},
+    {id:'interest', msg:function(v){return v ? '' : 'Please choose what you’re interested in.';}},
+    {id:'message', msg:function(v){return v ? '' : 'Please write your message.';}}
+  ];
+  function val(id){return document.getElementById(id).value.replace(/\r\n?/g,'\n').trim();}
+  function setErr(id, msg){
+    var el = document.getElementById(id), box = document.getElementById(id+'-err');
+    box.textContent = msg;
+    el.closest('.field').classList.toggle('bad', !!msg);
+    if(msg) el.setAttribute('aria-invalid','true'); else el.removeAttribute('aria-invalid');
+  }
+  function validate(showSummary){
+    var bad = [];
+    checks.forEach(function(c){
+      var m = c.msg(val(c.id));
+      setErr(c.id, m);
+      if(m) bad.push({id:c.id, msg:m});
+    });
+    if(bad.length && showSummary){
+      summary.innerHTML = '';
+      var p = document.createElement('p');
+      p.textContent = bad.length === 1 ? 'One thing needs fixing before the email can open:' : bad.length + ' things need fixing before the email can open:';
+      var ul = document.createElement('ul');
+      bad.forEach(function(b){
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = '#'+b.id; a.textContent = b.msg;
+        a.addEventListener('click', function(e){e.preventDefault(); document.getElementById(b.id).focus();});
+        li.appendChild(a); ul.appendChild(li);
+      });
+      summary.appendChild(p); summary.appendChild(ul);
+      summary.hidden = false;
+    } else if(!bad.length){ summary.hidden = true; summary.innerHTML=''; }
+    return bad;
+  }
+  checks.forEach(function(c){
+    var el = document.getElementById(c.id);
+    el.addEventListener('input', function(){ if(el.getAttribute('aria-invalid')) validate(false); });
+    el.addEventListener('change', function(){ if(el.getAttribute('aria-invalid')) validate(false); });
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    status.textContent = '';
+    var bad = validate(true);
+    if(bad.length){ summary.focus(); return; }
+    var interest = val('interest');
+    var lines = [
+      'Name: ' + val('name'),
+      'Email: ' + val('email'),
+      'Phone: ' + (val('phone') || 'Not given'),
+      'Interested in: ' + interest,
+      'City / State: ' + (val('place') || 'Not given'),
+      '',
+      'Message:',
+      val('message').replace(/\n/g,'\r\n')
+    ];
+    var subject = 'Scarab Amp Inquiry \u2014 ' + interest;
+    var href = 'mailto:' + TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
+    status.textContent = 'Your email app should now open with your message filled in. Nothing has been sent yet: check the email and press send there. If nothing opened, write to ' + TO + ' instead.';
+    window.location.href = href;
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var form = document.getElementById('news-form');
+  if(!form) return;
+  var input = document.getElementById('news-email');
+  var msg = document.getElementById('news-msg');
+  function show(text, bad){
+    msg.textContent = text;
+    msg.classList.toggle('bad', !!bad);
+    if(bad) input.setAttribute('aria-invalid','true'); else input.removeAttribute('aria-invalid');
+  }
+  input.addEventListener('input', function(){ if(input.getAttribute('aria-invalid')) show('', false); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = input.value.trim();
+    if(!v){ show('Please enter your email.', true); input.focus(); return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){ show('Please check your email address. It should look like name@example.com.', true); input.focus(); return; }
+    show('Thanks. Monthly notes and amp notices will begin when scarabamp.com launches. This preview does not save email addresses.', false);
+  });
+})();
+</script>
+</body>
+</html>
