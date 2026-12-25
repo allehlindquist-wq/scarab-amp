@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Mrs+Saint+Delafield&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{--bg:#0B0C0E;--bone:#F0ECE4;--copper:#C87D4B;--muted:#9b968d;--hair:rgba(240,236,228,.14);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Space Grotesk',Inter,system-ui,sans-serif}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -124,7 +124,7 @@
   footer .foot-menu a:hover{color:var(--copper)}
   footer .foot-by{grid-column:1/-1;margin:0;display:flex;align-items:center;justify-content:center;gap:14px;white-space:nowrap}
   footer .foot-by .micro{color:var(--muted)}
-  footer .foot-by .sig{font-family:"Mrs Saint Delafield",cursive;font-size:clamp(33px,9.6vw,44px);line-height:1.3;color:var(--bone);padding:0 20px 0 4px}
+  footer .foot-by .sig{display:block;width:clamp(180px,50vw,204px);height:auto}
 
   /* lightbox */
   .lb{position:fixed;inset:0;z-index:50;background:rgba(5,6,7,.94);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
@@ -275,7 +275,7 @@
     <div class="foot-bar">
       <a class="foot-logo" href="#top"><img src="assets/copper-symbol.webp" alt="Scarab Amp, back to top" width="640" height="431"></a>
       <nav class="foot-menu" aria-label="Footer"><a href="#work">The amps</a><a href="#warranty">Warranty</a><a href="support.html">Support</a><a href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Inquire</a></nav>
-      <p class="foot-by"><span class="micro">Built by</span> <span class="sig">Christian Lindquist</span></p>
+      <p class="foot-by"><span class="micro">Built by</span> <img class="sig" src="assets/signature.webp" width="760" height="185" alt="Christian Lindquist"></p>
     </div>
   </footer>
 
