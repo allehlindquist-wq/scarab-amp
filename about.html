@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About · Scarab Amp</title>
+<meta name="description" content="About Scarab Amp: Christian Lindquist in Portland, Oregon rebuilds vintage Bell &amp; Howell Filmosound 385 projector tube amps into low-watt, 1950s tweed-style guitar amps with custom wood and copper.">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="canonical" href="https://allehlindquist-wq.github.io/scarab-amp/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scarab Amp">
+<meta property="og:title" content="About · Scarab Amp">
+<meta property="og:description" content="Christian Lindquist in Portland, Oregon rebuilds vintage Bell &amp; Howell Filmosound 385 projector tube amps into low-watt guitar amps with custom wood and copper.">
+<meta property="og:url" content="https://allehlindquist-wq.github.io/scarab-amp/about.html">
+<meta property="og:image" content="https://allehlindquist-wq.github.io/scarab-amp/assets/real-guitar-rack.webp">
+<link rel="icon" type="image/png" href="favicon.png?v=3">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0B0C0E;--bone:#F0ECE4;--copper:#C87D4B;--muted:#9b968d;--hair:rgba(240,236,228,.14);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Space Grotesk',Inter,system-ui,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--bone);font-family:var(--sans);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+  .micro{font-family:var(--sans);font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500}
+  .skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--bone);color:var(--bg);padding:10px 16px;text-decoration:none}
+  .skip:focus{top:12px}
+
+  /* top bar (same as the main page) */
+  .bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(16px + env(safe-area-inset-top)) 22px 14px;}
+  .bar .brand{display:block;text-decoration:none;line-height:0}.bar .brand img{height:56px;width:auto}
+  .bar .links{margin-left:auto;display:flex;align-items:center;gap:22px}
+  .bar .inq{display:inline-flex;align-items:center;min-height:44px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;text-decoration:none;position:relative}
+  .bar .inq::after{content:"";position:absolute;left:0;right:0;bottom:9px;height:1px;background:var(--copper)}
+  .bar .inq[aria-current="page"]{color:var(--copper)}
+
+  .wrap{max-width:1320px;margin:0 auto;padding:0 22px}
+  .label{color:var(--copper);display:flex;align-items:center;gap:14px}
+  .label::before{content:"";width:28px;height:1px;background:var(--copper)}
+
+  /* page head */
+  .head{padding:calc(150px + env(safe-area-inset-top)) 0 48px}
+  .head h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,12vw,104px);line-height:.95;letter-spacing:-.015em;margin-top:20px}
+  .head h1 em{font-style:italic;color:#e9d9c8}
+  .head .sub{margin-top:22px;max-width:48ch;font-size:16px;line-height:1.7;color:rgba(240,236,228,.84)}
+
+  /* opening statement */
+  .statement{border-top:1px solid var(--hair);padding:56px 0;display:grid;gap:28px}
+  .statement .lead{font-family:var(--serif);font-weight:400;font-size:clamp(30px,7.6vw,58px);line-height:1.12;letter-spacing:-.005em;max-width:20ch}
+  .statement .lead em{font-style:italic;color:var(--copper)}
+  .statement .body{color:var(--muted);font-size:15.5px;line-height:1.75;max-width:46ch}
+  .statement .body + .body{margin-top:16px}
+
+  /* photo collage */
+  .collage{padding:8px 0 0}
+  .collage .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .collage figure{margin:0;min-width:0}
+  .collage .ph{position:relative;overflow:hidden;background:#121316;cursor:zoom-in;aspect-ratio:3/4}
+  .collage .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .collage .ph:hover img{transform:scale(1.025)}
+  .collage .feature{grid-column:1/-1}
+  .collage .cap{display:flex;justify-content:space-between;gap:16px;margin-top:14px;padding-top:12px;border-top:1px solid var(--hair);color:var(--muted)}
+  .collage .cap b{font-weight:500;color:var(--bone)}
+  .collage .cap .micro{font-size:10.5px}
+
+  /* info sections */
+  .info{border-top:1px solid var(--hair);padding:56px 0;display:grid;gap:22px}
+  .details{margin-top:72px}
+  .info h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,7vw,52px);line-height:1.04}
+  .info h2 em{font-style:italic;color:var(--copper)}
+  .info p{color:var(--muted);font-size:15.5px;line-height:1.75}
+  .info .col p{max-width:52ch}
+  .info .col h2 + p{margin-top:18px}
+  .info .col p + p{margin-top:14px}
+  .info a.more{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:14px;color:var(--bone);text-decoration:none;font-size:12px;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid var(--copper)}
+
+  /* closing line */
+  .closing{border-top:1px solid var(--hair);padding:72px 0 8px;text-align:center}
+  .closing p.big{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(36px,8vw,84px);line-height:1.04;letter-spacing:-.01em}
+  .closing p.big span{color:var(--copper)}
+  .closing a.cta{display:inline-flex;align-items:center;gap:14px;margin-top:40px;padding:16px 34px;border:1px solid var(--copper);color:var(--bone);text-decoration:none;font-size:12px;letter-spacing:.26em;text-transform:uppercase;transition:background .3s,color .3s}
+  .closing a.cta:hover{background:var(--copper);color:#0B0C0E}
+
+  footer{margin-top:90px;background:#07080a;border-top:1px solid var(--hair);padding:40px 22px calc(48px + env(safe-area-inset-bottom));text-align:center}
+  footer .foot-bar{margin:0 auto;max-width:1320px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:26px 28px}
+  footer .foot-logo{display:block;line-height:0;justify-self:start}
+  footer .foot-logo img{height:64px;width:auto}
+  footer .foot-menu{display:grid;grid-template-columns:auto auto;justify-content:center;justify-items:start;column-gap:26px}
+  footer .foot-menu a{display:inline-flex;align-items:center;min-height:44px;color:var(--bone);text-decoration:none;font-size:11px;letter-spacing:.2em;text-transform:uppercase;transition:color .3s}
+  footer .foot-menu a:hover{color:var(--copper)}
+  footer .foot-by{grid-column:1/-1;margin:0;display:flex;align-items:center;justify-content:center;gap:14px;white-space:nowrap}
+  footer .foot-by .micro{color:var(--muted)}
+  footer .foot-by .sig{display:block;width:clamp(180px,50vw,204px);height:auto}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;z-index:50;background:rgba(5,6,7,.94);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+  .lb.open{opacity:1;visibility:visible}
+  .lb img{max-width:100%;max-height:88vh;width:auto;height:auto}
+  .lb button{position:absolute;top:calc(16px + env(safe-area-inset-top));right:18px;background:none;border:1px solid var(--hair);color:var(--bone);width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer}
+  .lb .lbcap{position:absolute;bottom:calc(18px + env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:var(--muted)}
+
+  @media (prefers-reduced-motion:reduce){.collage .ph img{transition:none}}
+
+  @media (max-width:899px){
+    .collage .b3{grid-column:1/-1;width:calc(50% - 5px);justify-self:center}
+  }
+  @media (min-width:900px){
+    .bar{padding:20px 48px 16px}
+    .bar .brand img{height:84px}
+    .bar .links{gap:36px}
+    .wrap{padding:0 48px}
+    .head{padding-top:230px;padding-bottom:72px}
+    .head .sub{font-size:17px}
+    .statement{grid-template-columns:7fr 5fr;gap:80px;padding:90px 0;align-items:end}
+    .statement .col-label{grid-column:1/-1}
+    .collage .grid{grid-template-columns:repeat(6,1fr);gap:16px}
+    .collage .feature{grid-column:1/5;grid-row:1/3}
+    .collage .s1{grid-column:5/7;grid-row:1}
+    .collage .s2{grid-column:5/7;grid-row:2}
+    .collage .b1,.collage .b2,.collage .b3{grid-column:span 2}
+    .details{margin-top:120px}
+    .info{grid-template-columns:5fr 7fr;gap:80px;padding:80px 0}
+    .closing{padding-top:120px}
+    footer{margin-top:130px;padding:44px 48px}
+  }
+  @media (min-width:600px){footer .foot-menu{display:flex;gap:30px}}
+  @media (min-width:1180px){
+    footer .foot-bar{grid-template-columns:1fr auto 1fr;gap:32px;}
+    footer .foot-logo img{height:84px}
+    footer .foot-menu{display:flex;gap:36px}
+    footer .foot-by{grid-column:auto;justify-content:flex-end}
+  }
+  @media (max-width:420px){
+    .bar .links{gap:16px}
+    .bar .inq{letter-spacing:.18em}
+  }
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="brand" href="index.html" aria-label="Scarab Amp home"><img src="assets/copper-symbol.webp" alt="Scarab Amp" width="640" height="431"></a>
+    <nav class="links" aria-label="Site">
+      <a class="inq" href="about.html" aria-current="page">About</a>
+      <a class="inq" href="support.html">Support</a>
+      <a class="inq" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Inquire</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="head wrap">
+      <p class="micro label">About · Portland, Oregon</p>
+      <h1>Christian<br><em>Lindquist.</em></h1>
+      <p class="sub">The builder behind Scarab Amp, and the vintage projector amps he brings back to life as guitar amps.</p>
+    </div>
+
+    <section class="statement wrap" aria-labelledby="st-h">
+      <p class="micro label col-label">The builder</p>
+      <p class="lead" id="st-h">Vintage projector amps, <em>rebuilt to be played.</em></p>
+      <div>
+        <p class="body">Christian Lindquist works in Portland, Oregon. He tracks down vintage Bell &amp; Howell Filmosound 385 16mm film projector tube amps and rebuilds them into low-watt guitar amps in the spirit of a 1950s tweed.</p>
+        <p class="body">Each one is finished with custom wood and copper work and housed in a protective case, ready to play.</p>
+      </div>
+    </section>
+
+    <section class="collage wrap" aria-label="Photos from Christian’s studio">
+      <div class="grid">
+        <figure class="feature">
+          <div class="ph" data-cap="Guitars on the rack in Christian’s studio">
+            <img src="assets/real-guitar-rack.webp" alt="A rack of vintage acoustic and electric guitars lined up against a worn plaster wall with exposed lath" width="1200" height="1600" fetchpriority="high">
+          </div>
+        </figure>
+        <figure class="s1">
+          <div class="ph" data-cap="Filmosound 385 head · wood-and-copper frame on a sage-green cab">
+            <img src="assets/real-head-sage.webp" alt="A wood-and-copper Filmosound 385 head with exposed tubes, sitting on a sage-green Filmosound speaker cab" width="1200" height="1600" loading="lazy">
+          </div>
+        </figure>
+        <figure class="s2">
+          <div class="ph" data-cap="Filmosound 385 head · on a tan cab, guitars on the wall above">
+            <img src="assets/real-head-tan.webp" alt="Wood-and-copper Filmosound 385 head on a tan Filmosound speaker cab, vintage guitars on the wall above" width="1200" height="1600" loading="lazy">
+          </div>
+        </figure>
+        <figure class="b1">
+          <div class="ph" data-cap="Bare chassis · plugged in and dialed">
+            <img src="assets/real-chassis-plugged.webp" alt="Bare chrome Filmosound chassis with exposed tubes, plugged in with a red guitar cable" width="1200" height="1600" loading="lazy">
+          </div>
+        </figure>
+        <figure class="b2">
+          <div class="ph" data-cap="Sage-green Filmosound speaker cab · head on top">
+            <img src="assets/real-stack-sage.webp" alt="Front view of a sage-green Filmosound speaker cab with its patterned grille, a Filmosound head sitting on top" width="1200" height="1600" loading="lazy">
+          </div>
+        </figure>
+        <figure class="b3">
+          <div class="ph" data-cap="In the studio · mic’d up and ready to play">
+            <img src="assets/real-studio-rig.webp" alt="Christian’s studio: mic’d-up Filmosound amps, sage and tan cabs, pedals on the rug and vintage guitars on the wall" width="1200" height="1600" loading="lazy">
+          </div>
+        </figure>
+      </div>
+      <div class="cap micro"><b>The studio</b><span>Guitars, heads, and speaker cabs</span></div>
+    </section>
+
+    <div class="details">
+      <section class="info wrap" aria-labelledby="cab-h">
+        <p class="micro label">Speaker cabinets</p>
+        <div class="col">
+          <h2 id="cab-h">Vintage cabs, <em>chosen to match.</em></h2>
+          <p>Christian also refurbishes vintage speaker cabinets with original Jensen speakers. They are interchangeable add-ons, offered separately from the amp, so each player can pair a head with the cab that suits it.</p>
+        </div>
+      </section>
+
+      <section class="info wrap" aria-labelledby="few-h">
+        <p class="micro label">A few at a time</p>
+        <div class="col">
+          <h2 id="few-h">Small batch, <em>never twice the same.</em></h2>
+          <p>Christian builds a few amps at a time, as he finds good donor amps. Each one keeps its own wood, copper, and character, and each is a special piece for a studio or a guitar player.</p>
+        </div>
+      </section>
+
+      <section class="info wrap" aria-labelledby="w-h">
+        <p class="micro label">Warranty</p>
+        <div class="col">
+          <h2 id="w-h">One year, <em>all parts and labor.</em></h2>
+          <p>Every amp is backed by a one-year warranty on all parts and labor, and Christian stands behind every amp he sells.</p>
+          <a class="more" href="support.html">Support &amp; repairs <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </div>
+
+    <section class="closing wrap">
+      <p class="big">A special piece for every studio<br><span>and guitar player.</span></p>
+      <a class="cta" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Email Christian <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-bar">
+      <a class="foot-logo" href="index.html"><img src="assets/copper-symbol.webp" alt="Scarab Amp home" width="640" height="431"></a>
+      <nav class="foot-menu" aria-label="Footer"><a href="index.html#work">The amps</a><a href="about.html" aria-current="page">About</a><a href="index.html#warranty">Warranty</a><a href="support.html">Support</a><a href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Inquire</a></nav>
+      <p class="foot-by"><span class="micro">Built by</span> <img class="sig" src="assets/signature.webp" width="760" height="185" alt="Christian Lindquist"></p>
+    </div>
+  </footer>
+
+  <div class="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" aria-label="Close">×</button><img alt=""><p class="lbcap micro"></p></div>
+
+<script>
+(function(){
+  var lb=document.querySelector('.lb'), li=lb.querySelector('img'), lc=lb.querySelector('.lbcap'), last=null;
+  function open(img,cap){li.src=img.currentSrc||img.src;li.alt=img.alt;lc.innerHTML=cap||'';lb.classList.add('open');last=document.activeElement;lb.querySelector('button').focus();}
+  function close(){lb.classList.remove('open');if(last&&last.focus)last.focus();}
+  document.querySelectorAll('[data-cap]').forEach(function(f){
+    f.addEventListener('click',function(){open(f.querySelector('img'),f.getAttribute('data-cap'));});
+  });
+  lb.addEventListener('click',function(e){if(e.target!==li)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+</body>
+</html>
