@@ -35,9 +35,9 @@
   .micro{font-family:var(--sans);font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500}
 
   /* top bar */
-  .bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(22px + env(safe-area-inset-top)) 22px 18px;border-bottom:1px solid rgba(240,236,228,.16)}
-  .bar .brand{font-family:var(--sans);font-size:13px;letter-spacing:.34em;text-transform:uppercase;font-weight:500;text-decoration:none;text-indent:.34em}
-  .bar .inq{font-size:11px;letter-spacing:.26em;text-transform:uppercase;text-decoration:none;padding-bottom:3px;border-bottom:1px solid var(--copper)}
+  .bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(16px + env(safe-area-inset-top)) 22px 14px;min-height:150px}
+  .bar .brand{position:absolute;left:50%;transform:translateX(-50%);display:block;text-decoration:none;line-height:0}.bar .brand img{height:118px;width:auto}
+  .bar{align-items:flex-start}.bar .inq{margin-left:auto;margin-top:10px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;text-decoration:none;padding-bottom:3px;border-bottom:1px solid var(--copper)}
 
   /* hero */
   .hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#07080a}
@@ -45,7 +45,7 @@
   .hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 78%}
   .hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(11,12,14,0) 45%,rgba(11,12,14,.55) 100%)}
   .hero::before{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;z-index:1;pointer-events:none;background:linear-gradient(to top,rgba(7,8,10,.9) 0%,rgba(7,8,10,.62) 48%,rgba(7,8,10,0) 100%)}
-  .hero .topshade{position:absolute;left:0;right:0;top:0;height:22%;z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(7,8,10,.55),rgba(7,8,10,0))}
+  .hero .topshade{position:absolute;left:0;right:0;top:0;height:44%;z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(7,8,10,.74),rgba(7,8,10,.5) 45%,rgba(7,8,10,0))}
   .hero-copy{position:absolute;z-index:2;left:22px;right:22px;bottom:calc(64px + env(safe-area-inset-bottom))}
   .hero-copy .micro{color:var(--copper);display:flex;align-items:center;gap:14px;margin-bottom:18px}
   .hero-copy .micro::before{content:"";width:34px;height:1px;background:var(--copper)}
@@ -57,7 +57,7 @@
   .cue i{display:block;width:1px;height:46px;background:rgba(240,236,228,.5);position:relative;overflow:hidden}
   .cue i::after{content:"";position:absolute;left:0;top:-100%;width:1px;height:100%;background:var(--copper);animation:cue 2.6s ease-in-out infinite}
   @keyframes cue{0%{top:-100%}60%,100%{top:100%}}
-  .hero .idx{position:absolute;z-index:2;left:22px;top:calc(78px + env(safe-area-inset-top));color:rgba(240,236,228,.62)}
+  .hero .idx{position:absolute;z-index:2;left:22px;top:calc(168px + env(safe-area-inset-top));color:rgba(240,236,228,.62)}
 
   /* sections */
   .wrap{max-width:1320px;margin:0 auto;padding:0 22px}
@@ -97,6 +97,7 @@
 
   footer{margin-top:110px;background:#07080a;border-top:1px solid var(--hair);padding:96px 22px calc(72px + env(safe-area-inset-bottom));text-align:center}
   footer .micro{color:var(--copper)}
+  footer .emblem{width:132px;height:auto;margin:0 auto 34px}
   footer h2{font-family:var(--serif);font-weight:400;font-size:clamp(42px,10vw,92px);line-height:1;margin:22px auto 0;max-width:14ch}
   footer h2 em{font-style:italic}
   footer p.note{margin:22px auto 0;color:var(--muted);max-width:38ch;font-size:15px}
@@ -121,13 +122,15 @@
 
   @media (min-width:900px){
     .hero .ph img{object-position:50% 100%}
-    .bar{padding:26px 48px 22px}
+    .bar{padding:20px 48px 16px;min-height:0}
+    .bar .brand{left:48px;transform:none}
+    .bar .brand img{height:168px}
     .wrap{padding:0 48px}
     
     .hero-copy{left:48px;right:auto;bottom:72px;max-width:900px}
     .hero .sub{font-size:17px;margin-top:26px}
     .cue{right:48px;bottom:76px}
-    .hero .idx{left:48px;top:96px}
+    .hero .idx{left:48px;top:218px}
     .intro{grid-template-columns:7fr 5fr;gap:80px;padding:160px 0 60px;align-items:end}
     .intro .col-label{grid-column:1/-1}
     .quote{padding:110px 0 120px;margin-top:90px}
@@ -141,7 +144,8 @@
     .wide figure.ph{aspect-ratio:4/3;max-width:1040px;margin:0 auto}
     .wide figure.ph img{object-position:50% 62%}
     .wide .cap{max-width:1040px;margin-left:auto;margin-right:auto}
-    footer{margin-top:170px;padding-top:140px}
+    footer{margin-top:170px;padding-top:120px}
+    footer .emblem{width:156px;margin-bottom:42px}
   }
 
   @media (min-width:900px) and (max-width:1415px){.intro,.spread,.pair,.wide{padding-left:48px;padding-right:48px}}
@@ -157,7 +161,7 @@
 </head>
 <body>
   <header class="bar">
-    <a class="brand" href="#top">Scarab Amp</a>
+    <a class="brand" href="#top" aria-label="Scarab Amp"><img src="assets/logo-white.svg" alt="Scarab Amp logo" width="742" height="704"></a>
     <a class="inq" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Inquire</a>
   </header>
 
@@ -222,6 +226,7 @@
   </main>
 
   <footer>
+    <img class="emblem" src="assets/emblem-white.svg" alt="Scarab Amp emblem" width="1000" height="1000">
     <p class="micro">Inquiries</p>
     <h2>Ask what’s <em>on the bench.</em></h2>
     <p class="note">Chris only has a few amps at a time. Send a note to hear what’s finished and what’s coming next.</p>
