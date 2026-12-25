@@ -187,6 +187,29 @@
     footer .foot-menu{display:flex;gap:36px}
     footer .foot-by{grid-column:auto;justify-content:flex-end}
   }
+
+  /* polish: restore side gutters on the story section on wide screens */
+  @media (min-width:1416px){.intro.wrap{padding-left:48px;padding-right:48px}}
+
+  /* polish: shared across pages */
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--copper);outline-offset:4px}
+  .bar .inq{transition:color .3s}
+  .bar .inq:hover{color:var(--copper)}
+  @media (min-width:900px){
+    .info{align-items:start}
+    .info > .label{padding-top:16px}
+  }
+  footer .foot-bar{width:100%;padding-left:22px;padding-right:22px}
+  footer{padding-left:0;padding-right:0}
+  footer h2,footer p.note,footer a.cta{margin-left:auto;margin-right:auto}
+  @media (min-width:900px){footer .foot-bar{padding-left:48px;padding-right:48px}}
+  @media (max-width:599px){
+    footer .foot-bar{display:flex;flex-direction:column;align-items:center;gap:22px;padding-top:4px}
+    footer .foot-logo{align-self:center}
+    footer .foot-menu{display:flex;flex-wrap:wrap;justify-content:center;max-width:250px;column-gap:26px;row-gap:0}
+    footer .foot-by{justify-content:center;margin-top:6px}
+  }
+  @media (max-width:899px){.pair .cap span,.wide .cap span{text-align:right}}
 </style>
 </head>
 <body>
