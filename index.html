@@ -58,20 +58,19 @@
   .hero .ph{position:absolute;inset:0}
   .hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 78%}
   .hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(11,12,14,0) 45%,rgba(11,12,14,.55) 100%)}
-  .hero::before{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;z-index:1;pointer-events:none;background:linear-gradient(to top,rgba(7,8,10,.9) 0%,rgba(7,8,10,.62) 48%,rgba(7,8,10,0) 100%)}
+  .hero::before{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;z-index:1;pointer-events:none;background:linear-gradient(to top,rgba(7,8,10,.92) 0%,rgba(7,8,10,.72) 52%,rgba(7,8,10,0) 100%)}
   .hero .topshade{position:absolute;left:0;right:0;top:0;height:44%;z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(7,8,10,.74),rgba(7,8,10,.5) 45%,rgba(7,8,10,0))}
   .hero-copy{position:absolute;z-index:2;left:22px;right:22px;bottom:calc(64px + env(safe-area-inset-bottom))}
-  .hero-copy .micro{color:var(--copper);display:flex;align-items:center;gap:14px;margin-bottom:18px}
-  .hero-copy .micro::before{content:"";width:34px;height:1px;background:var(--copper)}
+  .hero-copy .model{margin-top:20px;font-size:19px;line-height:1.35;font-weight:500;color:var(--bone)}
   .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,15vw,132px);line-height:.9;letter-spacing:-.015em}
   .hero h1 em{font-style:italic;color:#e9d9c8}
-  .hero .sub{margin-top:20px;max-width:36ch;font-size:15px;line-height:1.6;color:rgba(240,236,228,.84)}
+  .hero .sub{margin-top:8px;max-width:36ch;font-size:15px;line-height:1.6;color:rgba(240,236,228,.92)}
   .cue{position:absolute;z-index:2;right:22px;bottom:calc(66px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:10px;color:rgba(240,236,228,.7);text-decoration:none}
   .cue span{writing-mode:vertical-rl;font-size:10px;letter-spacing:.3em;text-transform:uppercase}
   .cue i{display:block;width:1px;height:46px;background:rgba(240,236,228,.5);position:relative;overflow:hidden}
   .cue i::after{content:"";position:absolute;left:0;top:-100%;width:1px;height:100%;background:var(--copper);animation:cue 2.6s ease-in-out infinite}
   @keyframes cue{0%{top:-100%}60%,100%{top:100%}}
-  .hero .idx{position:absolute;z-index:2;left:22px;top:calc(96px + env(safe-area-inset-top));color:rgba(240,236,228,.62)}
+  .hero .idx{position:absolute;z-index:2;left:22px;top:calc(96px + env(safe-area-inset-top));color:var(--bone)}
 
   /* sections */
   .wrap{max-width:1320px;margin:0 auto;padding:0 22px}
@@ -149,7 +148,8 @@
     .wrap{padding:0 48px}
     
     .hero-copy{left:48px;right:auto;bottom:72px;max-width:900px}
-    .hero .sub{font-size:17px;margin-top:26px}
+    .hero-copy .model{font-size:24px;margin-top:28px}
+    .hero .sub{font-size:17px;margin-top:10px}
     .cue{right:48px;bottom:76px}
     .hero .idx{left:48px;top:128px}
     .hero .wline{font-size:15px;margin-top:18px}
@@ -203,8 +203,8 @@
     <div class="topshade"></div>
     <p class="micro idx">Custom builds · One at a time</p>
     <div class="hero-copy">
-      <p class="micro">Bell &amp; Howell Filmosound 385</p>
       <h1>Old projector amps,<br><em>reborn to play.</em></h1>
+      <p class="model">Bell &amp; Howell Filmosound 385</p>
       <p class="sub">Low-watt tube guitar amps, rebuilt by hand by Christian Lindquist. A few at a time, never twice the same.</p>
       <p class="wline"><a href="#warranty">Every amp comes with a one-year warranty on all parts and labor.</a></p>
     </div>
