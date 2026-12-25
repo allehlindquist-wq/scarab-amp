@@ -30,7 +30,7 @@
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--bone);font-family:var(--sans);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  img{display:block;max-width:100%}
+  img{display:block;max-width:100%;height:auto}
   a{color:inherit}
   .micro{font-family:var(--sans);font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500}
 
@@ -76,9 +76,9 @@
   .quote .micro{display:block;margin-top:26px;color:var(--muted)}
 
   .spread{padding:88px 0 0;display:grid;gap:56px}
-  figure.ph{position:relative;overflow:hidden;background:#121316;cursor:zoom-in}
-  figure.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-  figure.ph:hover img{transform:scale(1.025)}
+  .portrait,.wide figure.ph{position:relative;overflow:hidden;background:#121316;cursor:zoom-in}
+  .portrait img,.wide figure.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .portrait:hover img,.wide figure.ph:hover img{transform:scale(1.025)}
   .portrait{aspect-ratio:3/4}
   .cap{display:flex;justify-content:space-between;gap:16px;margin-top:14px;padding-top:12px;border-top:1px solid var(--hair);color:var(--muted)}
   .cap b{font-weight:500;color:var(--bone)}
@@ -103,13 +103,6 @@
   footer a.cta{display:inline-flex;align-items:center;gap:14px;margin-top:40px;padding:16px 34px;border:1px solid var(--copper);color:var(--bone);text-decoration:none;font-size:12px;letter-spacing:.26em;text-transform:uppercase;transition:background .3s,color .3s}
   footer a.cta:hover{background:var(--copper);color:#0B0C0E}
   footer .foot-meta{margin-top:72px;padding-top:22px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;color:var(--muted);max-width:1320px;margin-left:auto;margin-right:auto}
-
-  /* on hand */
-  .stock{padding:88px 0 0;display:grid;gap:28px}
-  .stock .lead{font-family:var(--serif);font-weight:400;font-size:clamp(32px,8vw,60px);line-height:1.08;letter-spacing:-.005em;max-width:18ch}
-  .stock .lead em{font-style:italic;color:var(--copper)}
-  .stock .body{color:var(--muted);font-size:15.5px;line-height:1.75;max-width:44ch}
-  .stock .body + .body{margin-top:16px}
 
   /* lightbox */
   .lb{position:fixed;inset:0;z-index:50;background:rgba(5,6,7,.94);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
@@ -145,16 +138,17 @@
     .pair{grid-template-columns:5fr 6fr;gap:96px;padding-top:160px;align-items:start}
     .pair .b{margin-top:180px}
     .wide{padding-top:170px}
-    .stock{grid-template-columns:7fr 5fr;gap:80px;padding-top:160px;align-items:end}
-    .stock .col-label{grid-column:1/-1}
     .wide figure.ph{aspect-ratio:4/3;max-width:1040px;margin:0 auto}
     .wide figure.ph img{object-position:50% 62%}
     .wide .cap{max-width:1040px;margin-left:auto;margin-right:auto}
     footer{margin-top:170px;padding-top:140px}
   }
 
+  @media (min-width:900px) and (max-width:1415px){.intro,.spread,.pair,.wide{padding-left:48px;padding-right:48px}}
+
   @media (max-width:899px){
     .hero .cue,.cue{display:none}
+    .intro{padding-left:22px;padding-right:22px}
     .spread, .pair, .wide{padding-left:0;padding-right:0}
     .spread .txt, .wide .cap, .pair .cap{padding-left:22px;padding-right:22px}
     .hero h1{font-size:clamp(50px,14vw,72px)}
@@ -224,14 +218,6 @@
         <img src="assets/real-studio-rig.webp" alt="Chris’s studio: mic’d-up Filmosound amps, sage and tan cabs, pedals on the rug and vintage guitars on the wall" width="1200" height="1600" loading="lazy">
       </figure>
       <div class="cap micro rv"><b>04</b><span>In the studio · mic’d up and ready to play</span></div>
-    </section>
-    <section class="stock wrap" id="on-hand">
-      <p class="micro label col-label rv">On hand</p>
-      <p class="lead rv">Five amps, and six 1x12 cabinets <em>with their original Jensen speakers.</em></p>
-      <div class="rv">
-        <p class="body">Photos and sound clips of each are coming.</p>
-        <p class="body">Chris works on his own and builds a few at a time. He sells the amps he has, then looks for more to rebuild.</p>
-      </div>
     </section>
   </main>
 
