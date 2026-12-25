@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Scarab Amp · Old projector amps, reborn to play</title>
-<meta name="description" content="Scarab Amp: low-watt tube guitar amps rebuilt by hand by Chris Lindquist from old Bell &amp; Howell Filmosound 385 projector amps. A few at a time, never twice the same.">
+<title>Scarab Amp · One-of-a-kind amps, built by hand</title>
+<meta name="description" content="Scarab Amp: one-of-a-kind, low-watt tube guitar amps, built by hand by Christian Lindquist with care for every detail. A few at a time, never twice the same.">
 <meta name="theme-color" content="#0B0C0E">
 <link rel="canonical" href="https://allehlindquist-wq.github.io/scarab-amp/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Scarab Amp">
-<meta property="og:title" content="Scarab Amp · Old projector amps, reborn to play">
-<meta property="og:description" content="Low-watt tube guitar amps rebuilt by hand by Chris Lindquist from old Bell &amp; Howell Filmosound 385 projector amps.">
+<meta property="og:title" content="Scarab Amp · One-of-a-kind amps, built by hand">
+<meta property="og:description" content="One-of-a-kind, low-watt tube guitar amps, built by hand by Christian Lindquist with care for every detail.">
 <meta property="og:url" content="https://allehlindquist-wq.github.io/scarab-amp/">
 <meta property="og:image" content="https://allehlindquist-wq.github.io/scarab-amp/assets/real-head-sage.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="1600">
 <meta property="og:image:alt" content="A wood-and-copper Filmosound 385 head with exposed tubes on a sage-green Filmosound speaker cab">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Scarab Amp · Old projector amps, reborn to play">
-<meta name="twitter:description" content="Low-watt tube guitar amps rebuilt by hand by Chris Lindquist from old Bell &amp; Howell Filmosound 385 projector amps.">
+<meta name="twitter:title" content="Scarab Amp · One-of-a-kind amps, built by hand">
+<meta name="twitter:description" content="One-of-a-kind, low-watt tube guitar amps, built by hand by Christian Lindquist with care for every detail.">
 <meta name="twitter:image" content="https://allehlindquist-wq.github.io/scarab-amp/assets/real-head-sage.webp">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -37,7 +37,22 @@
   /* top bar */
   .bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(16px + env(safe-area-inset-top)) 22px 14px;}
   .bar .brand{display:block;text-decoration:none;line-height:0}.bar .brand img{height:56px;width:auto}
-  .bar .inq{margin-left:auto;font-size:11px;letter-spacing:.26em;text-transform:uppercase;text-decoration:none;padding-bottom:3px;border-bottom:1px solid var(--copper)}
+  .bar .links{margin-left:auto;display:flex;align-items:center;gap:22px}
+  .bar .inq{display:inline-flex;align-items:center;min-height:44px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;text-decoration:none;position:relative}
+  .bar .inq::after{content:"";position:absolute;left:0;right:0;bottom:9px;height:1px;background:var(--copper)}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--copper);outline-offset:4px}
+
+  /* warranty line in hero */
+  .hero .wline{margin-top:14px;font-size:13.5px;line-height:1.6;color:rgba(240,236,228,.9)}
+  .hero .wline a{display:inline-block;color:inherit;text-decoration:none;border-bottom:1px solid rgba(200,125,75,.8);padding:10px 0 4px;margin:-10px 0 0;min-height:44px}
+
+  /* warranty section */
+  .warranty{margin-top:110px;padding-top:64px;border-top:1px solid var(--hair);display:grid;gap:22px}
+  .warranty h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,8vw,60px);line-height:1.02}
+  .warranty h2 em{font-style:italic;color:var(--copper)}
+  .warranty p.txt2{color:var(--muted);font-size:15.5px;line-height:1.75;max-width:44ch}
+  .warranty a.more{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:6px;color:var(--bone);text-decoration:none;font-size:12px;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid var(--copper);justify-self:start}
+  footer .foot-meta a{color:var(--bone);text-decoration:none;border-bottom:1px solid var(--copper);display:inline-flex;align-items:center;min-height:44px;padding:0 2px}
 
   /* hero */
   .hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#07080a}
@@ -109,7 +124,7 @@
   .lb{position:fixed;inset:0;z-index:50;background:rgba(5,6,7,.94);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
   .lb.open{opacity:1;visibility:visible}
   .lb img{max-width:100%;max-height:88vh;width:auto;height:auto;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-  .lb button{position:absolute;top:calc(16px + env(safe-area-inset-top));right:18px;background:none;border:1px solid var(--hair);color:var(--bone);width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer}
+  .lb button{position:absolute;top:calc(16px + env(safe-area-inset-top));right:18px;background:none;border:1px solid var(--hair);color:var(--bone);width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer}
   .lb .lbcap{position:absolute;bottom:calc(18px + env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:var(--muted)}
 
   
@@ -123,6 +138,7 @@
   @media (min-width:900px){
     .hero .ph img{object-position:50% 100%}
     .bar{padding:20px 48px 16px;min-height:0}
+    .bar .links{gap:36px}
     .bar .brand img{height:84px}
     .wrap{padding:0 48px}
     
@@ -130,6 +146,9 @@
     .hero .sub{font-size:17px;margin-top:26px}
     .cue{right:48px;bottom:76px}
     .hero .idx{left:48px;top:128px}
+    .hero .wline{font-size:15px;margin-top:18px}
+    .warranty{margin-top:170px;padding-top:90px;grid-template-columns:7fr 5fr;gap:80px;align-items:start}
+    .warranty .col-label{grid-column:1/-1}
     .intro{grid-template-columns:7fr 5fr;gap:80px;padding:160px 0 60px;align-items:end}
     .intro .col-label{grid-column:1/-1}
     .quote{padding:110px 0 120px;margin-top:90px}
@@ -161,7 +180,10 @@
 <body>
   <header class="bar">
     <a class="brand" href="#top" aria-label="Scarab Amp"><img src="assets/mark-white.svg" alt="Scarab Amp" width="1000" height="712"></a>
-    <a class="inq" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Inquire</a>
+    <nav class="links" aria-label="Site">
+      <a class="inq" href="support.html">Support</a>
+      <a class="inq" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Inquire</a>
+    </nav>
   </header>
 
   <section class="hero" id="top">
@@ -170,8 +192,9 @@
     <p class="micro idx">Custom builds · One at a time</p>
     <div class="hero-copy">
       <p class="micro">Bell &amp; Howell Filmosound 385</p>
-      <h1>Old projector amps,<br><em>reborn to play.</em></h1>
-      <p class="sub">Low-watt tube guitar amps, rebuilt by hand by Chris Lindquist. A few at a time, never twice the same.</p>
+      <h1>One-of-a-kind amps,<br><em>built by hand.</em></h1>
+      <p class="sub">Low-watt tube guitar amps, built one at a time by Christian Lindquist, with care for every detail. Only a few at a time, never twice the same.</p>
+      <p class="wline"><a href="#warranty">Every amp comes with a one-year warranty on all parts and labor.</a></p>
     </div>
     <a class="cue" href="#story" aria-label="Scroll down"><span>Scroll</span><i></i></a>
   </section>
@@ -179,17 +202,17 @@
   <main>
     <section class="intro wrap" id="story">
       <p class="micro label col-label rv">The story</p>
-      <p class="lead rv">Every Scarab Amp begins as a Bell &amp; Howell Filmosound 385, <em>taken apart and rebuilt by hand.</em></p>
+      <p class="lead rv">Every Scarab Amp is a one-of-a-kind piece, <em>built by hand with attention to every detail.</em></p>
       <div class="rv">
-        <p class="body">What comes out is a low-watt tube guitar amp with the warm, touch-sensitive feel of a 1950s tweed. It stays clean and clear under a soft touch, then eases into smooth drive as you dig in.</p>
-        <p class="body">Chris builds them one at a time, a few at a time, as he finds good donor amps. Each one keeps its own wood, copper, and character.</p>
+        <p class="body">Each one begins as a Bell &amp; Howell Filmosound 385, taken apart and rebuilt by hand. What comes out is a low-watt tube guitar amp with the warm, touch-sensitive feel of a 1950s tweed. It stays clean and clear under a soft touch, then eases into smooth drive as you dig in.</p>
+        <p class="body">Christian is the only builder, and he makes them one at a time, a few at a time, as he finds good donor amps. The difference is in the details he puts into each one, and each keeps its own wood, copper, and character.</p>
       </div>
     </section>
 
     <section class="wrap">
       <div class="quote rv">
         <blockquote>Rebuilt one at a time.<br><span>Never twice the same.</span></blockquote>
-        <span class="micro">Scarab Amp · Chris Lindquist</span>
+        <span class="micro">Scarab Amp · Christian Lindquist</span>
       </div>
     </section>
 
@@ -218,9 +241,17 @@
 
     <section class="wide wrap">
       <figure class="ph rv" data-cap="In the studio · mic’d up and ready to play">
-        <img src="assets/real-studio-rig.webp" alt="Chris’s studio: mic’d-up Filmosound amps, sage and tan cabs, pedals on the rug and vintage guitars on the wall" width="1200" height="1600" loading="lazy">
+        <img src="assets/real-studio-rig.webp" alt="Christian’s studio: mic’d-up Filmosound amps, sage and tan cabs, pedals on the rug and vintage guitars on the wall" width="1200" height="1600" loading="lazy">
       </figure>
       <div class="cap micro rv"><b>04</b><span>In the studio · mic’d up and ready to play</span></div>
+    </section>
+    <section class="warranty wrap" id="warranty" aria-labelledby="warranty-h">
+      <p class="micro label col-label rv">Warranty</p>
+      <h2 id="warranty-h" class="rv">One year, <em>all parts and labor.</em></h2>
+      <div class="rv">
+        <p class="txt2">Every Scarab Amp has a one-year warranty covering all parts and labor. Christian builds each amp himself, and he stands behind his work. If something isn’t right, or you have a question about your amp, get in touch.</p>
+        <a class="more" href="support.html">Support &amp; repairs <span aria-hidden="true">→</span></a>
+      </div>
     </section>
   </main>
 
@@ -228,9 +259,9 @@
     <img class="emblem" src="assets/emblem-white.svg?v=2" alt="Scarab Amp emblem" width="1000" height="1000">
     <p class="micro">Inquiries</p>
     <h2>Ask what’s <em>on the bench.</em></h2>
-    <p class="note">Chris only has a few amps at a time. Send a note to hear what’s finished and what’s coming next.</p>
-    <a class="cta" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Email Chris <span aria-hidden="true">→</span></a>
-    <div class="foot-meta micro"><span>Scarab Amp</span><span>Built by Chris Lindquist</span></div>
+    <p class="note">Christian only has a few amps at a time. Send a note to hear what’s finished and what’s coming next.</p>
+    <a class="cta" href="mailto:chrislindquist50@gmail.com?subject=Scarab%20Amp">Email Christian <span aria-hidden="true">→</span></a>
+    <div class="foot-meta micro"><span>Scarab Amp</span><a href="support.html">Support</a><span>Built by Christian Lindquist</span></div>
   </footer>
 
   <div class="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" aria-label="Close">×</button><img alt=""><p class="lbcap micro"></p></div>
