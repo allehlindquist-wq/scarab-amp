@@ -22,9 +22,9 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#0B0C0E;--bone:#F0ECE4;--copper:#C87D4B;--muted:#9b968d;--hair:rgba(240,236,228,.14);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Space Grotesk',Inter,system-ui,sans-serif}
+  :root{--bg:#0B0C0E;--bone:#F0ECE4;--copper:#C87D4B;--muted:#9b968d;--hair:rgba(240,236,228,.14);--serif:'Marcellus',Georgia,serif;--sans:'Plus Jakarta Sans','Segoe UI',Arial,system-ui,sans-serif}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--bone);font-family:var(--sans);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -211,6 +211,9 @@
   @media (max-width:599px){
     footer .news + .foot-bar{padding-top:26px}
   }
+  /* Marcellus headline sizing */
+  @media (min-width:900px){.info #cab-h{font-size:clamp(26px,3.19vw,46px)}.info #few-h{font-size:clamp(24px,2.84vw,41px)}.info #w-h{font-size:clamp(28px,3.47vw,50px)}}
+  @media (max-width:899px){.info #w-h{font-size:clamp(20px,6.6vw,44px)}.closing p.big{font-size:clamp(18px,6.3vw,68px)}}
 </style>
 </head>
 <body>

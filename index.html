@@ -24,9 +24,9 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#0B0C0E;--bone:#F0ECE4;--copper:#C87D4B;--muted:#9b968d;--hair:rgba(240,236,228,.14);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Space Grotesk',Inter,system-ui,sans-serif}
+  :root{--bg:#0B0C0E;--bone:#F0ECE4;--copper:#C87D4B;--muted:#9b968d;--hair:rgba(240,236,228,.14);--serif:'Marcellus',Georgia,serif;--sans:'Plus Jakarta Sans','Segoe UI',Arial,system-ui,sans-serif}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--bone);font-family:var(--sans);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -253,7 +253,7 @@
       linear-gradient(to top,rgba(7,8,10,.42) 0%,rgba(7,8,10,0) 16%)}
     .hero .idx{position:static;left:auto;top:auto;bottom:auto;transform:none;color:var(--bone);margin:0 0 18px}
     .hero-copy{position:absolute;inset:auto;left:48px;top:50%;transform:translateY(-50%);right:auto;width:min(40vw,540px);pointer-events:auto;animation:none}
-    .hero h1{position:static;left:auto;right:auto;top:auto;font-size:clamp(64px,6.6vw,104px);line-height:.9}
+    .hero h1{position:static;left:auto;right:auto;top:auto;font-size:min(82px,6.2vw);line-height:.96}
     .hero-detail{position:static;left:auto;right:auto;bottom:auto;margin-top:26px;padding-top:20px;border-top:1px solid rgba(200,125,75,.55);max-width:40ch}
     .hero-copy .model{font-size:23px}
     .hero .sub{font-size:16.5px;margin-top:10px;max-width:36ch}
@@ -268,7 +268,7 @@
 
   /* mobile: three-line headline sized to the plaster wall above the copper handle */
   @media (max-width:899px){
-    .hero h1{left:14px;right:14px;white-space:nowrap;letter-spacing:-.025em;font-size:calc(13.56vw - 4.4px);line-height:.92}
+    .hero h1{left:14px;right:14px;white-space:nowrap;letter-spacing:-.025em;font-size:calc(11.66vw - 3.78px);line-height:.92}
     .hero .idx{font-size:12.5px}
     .hero-copy .model{font-size:20px}
     .hero .sub{font-size:16px}
@@ -278,6 +278,9 @@
     .hero .idx{top:calc(88px + env(safe-area-inset-top))}
     .hero h1{top:calc(108px + env(safe-area-inset-top))}
   }
+  /* Marcellus headline sizing */
+  @media (min-width:900px){.warranty h2{font-size:clamp(28px,3.47vw,50px)}}
+  @media (max-width:899px){.quote blockquote{font-size:clamp(24px,8.9vw,90px)}.txt h2{font-size:clamp(24px,7.6vw,52px)}}
 </style>
 </head>
 <body>
